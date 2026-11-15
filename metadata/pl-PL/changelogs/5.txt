@@ -1,0 +1,4 @@
+v0.3.2
+
+Zmiany:
+- Nowa ikona aplikacji: niebieska tarcza zegara z białymi wskazówkami

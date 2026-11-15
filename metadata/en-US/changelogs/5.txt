@@ -1,0 +1,4 @@
+v0.3.2
+
+Changes:
+- New app icon: a blue clock face with white hands
