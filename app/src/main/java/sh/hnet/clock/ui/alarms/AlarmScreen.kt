@@ -23,8 +23,8 @@ import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.material3.ToggleButton
+import androidx.compose.material3.ToggleButtonDefaults
 import androidx.compose.material3.rememberDatePickerState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -46,19 +46,21 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import androidx.core.text.htmlEncode
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import java.time.Instant
+import java.time.LocalDate
+import java.time.ZoneId
+import java.time.ZoneOffset
 import kotlinx.coroutines.CoroutineScope
 import sh.hnet.clock.ClockApplication
-import sh.hnet.clock.reliability.Ringing
-import sh.hnet.clock.ui.components.ProblemCard
-import sh.hnet.clock.ui.components.rememberProblemFix
-import sh.hnet.clock.ui.components.rememberReliability
-import sh.hnet.clock.ui.settings.rememberSystemSounds
-import sh.hnet.clock.ui.settings.soundGoneText
 import sh.hnet.clock.R
 import sh.hnet.clock.alarm.Alarm
 import sh.hnet.clock.alarm.Days
+import sh.hnet.clock.reliability.Ringing
 import sh.hnet.clock.ring.SoundChoice
 import sh.hnet.clock.ui.components.DestructiveButton
+import sh.hnet.clock.ui.components.DialogConfirmButton
+import sh.hnet.clock.ui.components.DialogDismissButton
+import sh.hnet.clock.ui.components.ProblemCard
 import sh.hnet.clock.ui.components.RowIcon
 import sh.hnet.clock.ui.components.SettingsGroup
 import sh.hnet.clock.ui.components.SettingsNavigationRow
@@ -68,14 +70,14 @@ import sh.hnet.clock.ui.components.TextDialog
 import sh.hnet.clock.ui.components.groupShapes
 import sh.hnet.clock.ui.components.rememberNotificationAsk
 import sh.hnet.clock.ui.components.rememberNow
+import sh.hnet.clock.ui.components.rememberProblemFix
+import sh.hnet.clock.ui.components.rememberReliability
 import sh.hnet.clock.ui.components.rememberTimeFormats
 import sh.hnet.clock.ui.components.settingsRowColors
 import sh.hnet.clock.ui.components.tabular
+import sh.hnet.clock.ui.settings.rememberSystemSounds
+import sh.hnet.clock.ui.settings.soundGoneText
 import sh.hnet.clock.ui.settings.soundName
-import java.time.Instant
-import java.time.LocalDate
-import java.time.ZoneId
-import java.time.ZoneOffset
 
 /**
  * An alarm's page (SPEC §3.2.3): every change is saved at once, as on the settings pages – no Save,
@@ -230,7 +232,7 @@ fun AlarmScreen(id: Long, onBack: () -> Unit, onOpenSound: () -> Unit, snackbars
         DatePickerDialog(
             onDismissRequest = { pickingDate = false },
             confirmButton = {
-                TextButton(onClick = {
+                DialogConfirmButton(onClick = {
                     pickingDate = false
                     state.selectedDateMillis?.let { millis ->
                         val date: LocalDate = Instant.ofEpochMilli(millis).atZone(ZoneOffset.UTC).toLocalDate()
@@ -238,7 +240,7 @@ fun AlarmScreen(id: Long, onBack: () -> Unit, onOpenSound: () -> Unit, snackbars
                     }
                 }) { Text(stringResource(R.string.button_save)) }
             },
-            dismissButton = { TextButton(onClick = { pickingDate = false }) { Text(stringResource(R.string.button_cancel)) } },
+            dismissButton = { DialogDismissButton(onClick = { pickingDate = false }) { Text(stringResource(R.string.button_cancel)) } },
         ) { DatePicker(state) }
     }
     if (editingLabel) {
@@ -289,6 +291,8 @@ private fun RepeatRow(alarm: Alarm, shape: androidx.compose.ui.graphics.Shape, r
                             week.lastIndex -> ButtonGroupDefaults.connectedTrailingButtonShapes()
                             else -> ButtonGroupDefaults.connectedMiddleButtonShapes()
                         },
+                        // Unchecked one container level above the row (the owner, 27 Nov 2026): M3's unchecked surfaceContainer is the row's own color, so the days not chosen vanished into it
+                        colors = ToggleButtonDefaults.colors(containerColor = MaterialTheme.colorScheme.surfaceContainerHighest),
                         contentPadding = PaddingValues(0.dp),
                         modifier = Modifier.weight(1f).height(40.dp).semantics { contentDescription = name; role = Role.Checkbox },
                     ) {

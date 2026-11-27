@@ -134,7 +134,9 @@ private fun VolumeButtonsRow(current: VolumeButtons, shape: androidx.compose.ui.
                             VolumeButtons.entries.lastIndex -> ButtonGroupDefaults.connectedTrailingButtonShapes()
                             else -> ButtonGroupDefaults.connectedMiddleButtonShapes()
                         },
+                        // Unchecked one container level above the row (the owner, 27 Nov 2026): M3's unchecked surfaceContainer is the row's own color, so the choices not taken vanished into it
                         colors = ToggleButtonDefaults.colors(
+                            containerColor = MaterialTheme.colorScheme.surfaceContainerHighest,
                             checkedContainerColor = MaterialTheme.colorScheme.secondaryContainer,
                             checkedContentColor = MaterialTheme.colorScheme.onSecondaryContainer,
                         ),

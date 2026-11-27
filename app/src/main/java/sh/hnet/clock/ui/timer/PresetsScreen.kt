@@ -39,7 +39,6 @@ import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.SnackbarResult
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -57,8 +56,8 @@ import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.platform.LocalResources
+import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.CustomAccessibilityAction
@@ -80,6 +79,8 @@ import sh.hnet.clock.R
 import sh.hnet.clock.timer.TimerController
 import sh.hnet.clock.timer.TimerInput
 import sh.hnet.clock.timer.TimerPreset
+import sh.hnet.clock.ui.components.DialogConfirmButton
+import sh.hnet.clock.ui.components.DialogDismissButton
 import sh.hnet.clock.ui.components.LazySettingsPage
 import sh.hnet.clock.ui.components.SETTINGS_GROUP_GAP
 import sh.hnet.clock.ui.components.SETTINGS_ROW_GAP
@@ -317,9 +318,9 @@ private fun PresetSheet(preset: TimerPreset?, onDismiss: () -> Unit, onSave: (St
         AlertDialog(
             onDismissRequest = { asking = false },
             title = { Text(stringResource(R.string.title_discard_changes)) },
-            dismissButton = { TextButton(onClick = { asking = false }) { Text(stringResource(R.string.button_keep_editing)) } },
+            dismissButton = { DialogDismissButton(onClick = { asking = false }) { Text(stringResource(R.string.button_keep_editing)) } },
             confirmButton = {
-                TextButton(onClick = {
+                DialogConfirmButton(onClick = {
                     asking = false
                     discarding = true
                     scope.launch { sheet.hide() }.invokeOnCompletion { onDismiss() }

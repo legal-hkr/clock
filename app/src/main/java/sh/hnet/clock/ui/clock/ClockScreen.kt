@@ -3,7 +3,6 @@
 package sh.hnet.clock.ui.clock
 
 import androidx.compose.animation.core.animateDpAsState
-import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -18,6 +17,8 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.AssistChip
+import androidx.compose.material3.AssistChipDefaults
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.Icon
@@ -34,13 +35,13 @@ import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalHapticFeedback
+import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
@@ -55,24 +56,25 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.core.text.htmlEncode
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import java.time.Instant
+import java.time.ZoneId
+import kotlin.math.abs
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
 import sh.hnet.clock.ClockApplication
 import sh.hnet.clock.R
 import sh.hnet.clock.alarm.nextPending
-import sh.hnet.clock.ui.alarms.whenText
-import androidx.compose.material3.AssistChip
-import androidx.compose.material3.AssistChipDefaults
-import androidx.compose.ui.platform.LocalResources
 import sh.hnet.clock.time.TimeDifference
 import sh.hnet.clock.time.ZoneNames
 import sh.hnet.clock.time.isAway
 import sh.hnet.clock.time.mergeOrder
 import sh.hnet.clock.time.zoneOrNull
+import sh.hnet.clock.ui.alarms.whenText
 import sh.hnet.clock.ui.components.DestinationScaffold
-import sh.hnet.clock.ui.components.SwipeToRemove
 import sh.hnet.clock.ui.components.FAB_CLEARANCE
 import sh.hnet.clock.ui.components.LocalSnackbarLift
+import sh.hnet.clock.ui.components.RowIcon
+import sh.hnet.clock.ui.components.SwipeToRemove
 import sh.hnet.clock.ui.components.TimeFormats
 import sh.hnet.clock.ui.components.dragAfterLongPress
 import sh.hnet.clock.ui.components.groupShapes
@@ -82,9 +84,6 @@ import sh.hnet.clock.ui.components.rememberReorderState
 import sh.hnet.clock.ui.components.rememberTimeFormats
 import sh.hnet.clock.ui.components.reorderableItem
 import sh.hnet.clock.ui.components.tabular
-import java.time.Instant
-import java.time.ZoneId
-import kotlin.math.abs
 
 /**
  * Clock (SPEC §3.5): the local time and date, then the user's cities with their difference from
@@ -308,9 +307,7 @@ private fun CityRow(name: String, difference: String, time: String, shape: Shape
             horizontalArrangement = Arrangement.spacedBy(16.dp),
         ) {
             if (home) {
-                Box(Modifier.size(40.dp).clip(RoundedCornerShape(12.dp)).background(MaterialTheme.colorScheme.surface), contentAlignment = Alignment.Center) {
-                    Icon(painterResource(R.drawable.ic_home_filled), contentDescription = null, tint = MaterialTheme.colorScheme.onSurface)
-                }
+                RowIcon(R.drawable.ic_home_filled)
             }
             Column(Modifier.weight(1f)) {
                 Text(name, style = MaterialTheme.typography.bodyLarge, maxLines = 2, overflow = TextOverflow.Ellipsis)

@@ -13,7 +13,6 @@ import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.SnackbarResult
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Modifier
@@ -55,13 +54,13 @@ fun ErrorDetailsDialog(error: ErrorDetails, onDismiss: () -> Unit) {
             }
         },
         dismissButton = {
-            TextButton(onClick = {
+            DialogDismissButton(onClick = {
                 scope.launch {
                     clipboard.setClipEntry(ClipEntry(ClipData.newPlainText(null, error.message + "\n" + error.details)))
                     Toast.makeText(context, copied, Toast.LENGTH_SHORT).show()
                 }
             }) { Text(stringResource(R.string.button_copy)) }
         },
-        confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.button_close)) } },
+        confirmButton = { DialogConfirmButton(onClick = onDismiss) { Text(stringResource(R.string.button_close)) } },
     )
 }

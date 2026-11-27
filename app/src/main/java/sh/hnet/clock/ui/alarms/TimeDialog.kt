@@ -6,7 +6,6 @@ import android.content.Context
 import android.text.format.DateFormat
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.material3.TimeInput
 import androidx.compose.material3.TimePicker
 import androidx.compose.material3.TimePickerDialog
@@ -22,6 +21,8 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.core.content.edit
 import sh.hnet.clock.R
+import sh.hnet.clock.ui.components.DialogConfirmButton
+import sh.hnet.clock.ui.components.DialogDismissButton
 
 /**
  * The time of an alarm (SPEC §3.2.2): Material's time picker in its standard dialog – the dial
@@ -36,8 +37,8 @@ fun TimeDialog(hour: Int, minute: Int, onDismiss: () -> Unit, onSave: (hour: Int
     val mode = if (input) TimePickerDisplayMode.Input else TimePickerDisplayMode.Picker
     TimePickerDialog(
         onDismissRequest = onDismiss,
-        confirmButton = { TextButton(onClick = { onSave(state.hour, state.minute) }) { Text(stringResource(R.string.button_save)) } },
-        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.button_cancel)) } },
+        confirmButton = { DialogConfirmButton(onClick = { onSave(state.hour, state.minute) }) { Text(stringResource(R.string.button_save)) } },
+        dismissButton = { DialogDismissButton(onClick = onDismiss) { Text(stringResource(R.string.button_cancel)) } },
         title = { TimePickerDialogDefaults.Title(displayMode = mode) },
         modeToggleButton = {
             TimePickerDialogDefaults.DisplayModeToggle(

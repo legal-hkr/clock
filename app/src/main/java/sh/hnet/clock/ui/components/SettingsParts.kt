@@ -8,28 +8,27 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.asPaddingValues
-import androidx.compose.foundation.layout.navigationBars
-import androidx.compose.foundation.lazy.LazyListState
-import androidx.compose.foundation.lazy.LazyListScope
-import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListScope
+import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.CornerBasedShape
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Badge
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.Icon
-import androidx.compose.foundation.layout.Row
-import androidx.compose.material3.RadioButton
-import androidx.compose.material3.Badge
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.IconButtonColors
 import androidx.compose.material3.IconButtonDefaults
@@ -39,6 +38,7 @@ import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.ListItemShapes
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.PlainTooltip
+import androidx.compose.material3.RadioButton
 import androidx.compose.material3.SegmentedListItem
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
@@ -203,7 +203,8 @@ fun SettingsGroup(title: String? = null, content: SettingsGroupScope.() -> Unit)
 @Composable
 fun groupShapes(index: Int, count: Int): ListItemShapes {
     val segmented = ListItemDefaults.segmentedShapes(index, count)
-    if (count > 1) return segmented
+    // A selected or checked row keeps its segment's shape (the owner, 27 Nov 2026): M3 rounds it whole, and the group fell apart while the switch or radio already shows the state
+    if (count > 1) return segmented.copy(selectedShape = segmented.shape)
     val first = ListItemDefaults.segmentedShapes(0, 2).shape as? CornerBasedShape ?: return segmented
     val last = ListItemDefaults.segmentedShapes(1, 2).shape as? CornerBasedShape ?: return segmented
     val outer = first.copy(bottomStart = last.bottomStart, bottomEnd = last.bottomEnd)
@@ -217,18 +218,35 @@ fun groupShapes(index: Int, count: Int): ListItemShapes {
     )
 }
 
-/** Segments on surfaceContainer, so a group stands out from the page as one block. */
+/**
+ * Segments on surfaceContainer, so a group stands out from the page as one block. A selected or
+ * checked row keeps the group's colors (the owner, 27 Nov 2026): M3 gives it secondaryContainer,
+ * which made it a lighter card of its own while its switch or radio already shows the state.
+ */
 @Composable
-fun settingsRowColors(): ListItemColors =
-    ListItemDefaults.segmentedColors(containerColor = MaterialTheme.colorScheme.surfaceContainer)
+fun settingsRowColors(): ListItemColors {
+    val colors = ListItemDefaults.segmentedColors(containerColor = MaterialTheme.colorScheme.surfaceContainer)
+    return colors.copy(
+        selectedContainerColor = colors.containerColor,
+        selectedContentColor = colors.contentColor,
+        selectedLeadingContentColor = colors.leadingContentColor,
+        selectedTrailingContentColor = colors.trailingContentColor,
+        selectedOverlineContentColor = colors.overlineContentColor,
+        selectedSupportingContentColor = colors.supportingContentColor,
+    )
+}
 
-/** The tonal leading icon box of a row; [error] for a row reporting a problem. */
+/**
+ * A row's leading icon as M3's list "leading avatar": a 40 dp circle on primaryContainer (the
+ * owner, 27 Nov 2026; the family's 12 dp square on secondaryContainer hardly stood out on the row);
+ * [error] for a row reporting a problem.
+ */
 @Composable
 fun RowIcon(@DrawableRes icon: Int, error: Boolean = false) {
-    val container = if (error) MaterialTheme.colorScheme.errorContainer else MaterialTheme.colorScheme.secondaryContainer
-    val content = if (error) MaterialTheme.colorScheme.onErrorContainer else MaterialTheme.colorScheme.onSecondaryContainer
+    val container = if (error) MaterialTheme.colorScheme.errorContainer else MaterialTheme.colorScheme.primaryContainer
+    val content = if (error) MaterialTheme.colorScheme.onErrorContainer else MaterialTheme.colorScheme.onPrimaryContainer
     Box(
-        Modifier.size(40.dp).clip(RoundedCornerShape(12.dp)).background(container),
+        Modifier.size(40.dp).clip(CircleShape).background(container),
         contentAlignment = Alignment.Center,
     ) {
         Icon(painterResource(icon), contentDescription = null, tint = content)
