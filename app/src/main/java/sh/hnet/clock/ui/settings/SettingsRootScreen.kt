@@ -57,7 +57,7 @@ fun SettingsRootScreen(
             row { shapes ->
                 val timerSound by app.preferences.timerSound.collectAsStateWithLifecycle(SoundChoice.Default)
                 val summary = stringResource(R.string.label_sound_value, soundName(timerSound))
-                SettingsNavigationRow(shapes, R.drawable.ic_hourglass_empty, stringResource(R.string.title_settings_timers), summary, onClick = onOpenTimers)
+                SettingsNavigationRow(shapes, R.drawable.ic_hourglass, stringResource(R.string.title_settings_timers), summary, onClick = onOpenTimers)
             }
             row { shapes ->
                 // Everything that rings: any enabled alarm with a sound, or the timers' sound

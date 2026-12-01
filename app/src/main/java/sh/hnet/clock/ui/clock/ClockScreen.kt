@@ -2,7 +2,6 @@
 
 package sh.hnet.clock.ui.clock
 
-import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -20,7 +19,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.AssistChip
 import androidx.compose.material3.AssistChipDefaults
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
-import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.SnackbarDuration
@@ -71,13 +69,14 @@ import sh.hnet.clock.time.mergeOrder
 import sh.hnet.clock.time.zoneOrNull
 import sh.hnet.clock.ui.alarms.whenText
 import sh.hnet.clock.ui.components.DestinationScaffold
-import sh.hnet.clock.ui.components.FAB_CLEARANCE
-import sh.hnet.clock.ui.components.LocalSnackbarLift
+import sh.hnet.clock.ui.components.MAIN_ACTION_CLEARANCE
+import sh.hnet.clock.ui.components.MainActionButton
 import sh.hnet.clock.ui.components.RowIcon
 import sh.hnet.clock.ui.components.SwipeToRemove
 import sh.hnet.clock.ui.components.TimeFormats
 import sh.hnet.clock.ui.components.dragAfterLongPress
 import sh.hnet.clock.ui.components.groupShapes
+import sh.hnet.clock.ui.components.mainActionPlace
 import sh.hnet.clock.ui.components.moveActions
 import sh.hnet.clock.ui.components.rememberNow
 import sh.hnet.clock.ui.components.rememberReorderState
@@ -190,7 +189,7 @@ fun ClockScreen(
     DestinationScaffold(stringResource(R.string.label_nav_clock), onOpenSettings, subtitle = subtitle) {
         if (stored != null && rows.isEmpty() && visible.isEmpty() && !away) {
             // No cities: the local time is the page, centered (§3.5.5)
-            Box(Modifier.fillMaxSize().padding(bottom = FAB_CLEARANCE), contentAlignment = Alignment.Center) {
+            Box(Modifier.fillMaxSize().padding(bottom = MAIN_ACTION_CLEARANCE), contentAlignment = Alignment.Center) {
                 LocalTime(formats, now, local, showSeconds, centered = true, chip = alarmChip)
             }
         } else {
@@ -198,7 +197,7 @@ fun ClockScreen(
             LazyColumn(
                 state = list,
                 modifier = Modifier.fillMaxSize(),
-                contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = FAB_CLEARANCE),
+                contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = MAIN_ACTION_CLEARANCE),
             ) {
                 item(key = "local", contentType = "local") {
                     LocalTime(formats, now, local, showSeconds, centered = false, modifier = Modifier.padding(start = 12.dp, top = 8.dp, bottom = 24.dp), chip = alarmChip)
@@ -249,13 +248,8 @@ fun ClockScreen(
                 }
             }
         }
-        val lift by animateDpAsState(LocalSnackbarLift.current, MaterialTheme.motionScheme.defaultSpatialSpec())
-        FloatingActionButton(
-            onClick = onAddCity,
-            modifier = Modifier.align(Alignment.BottomEnd).padding(end = 16.dp, bottom = 16.dp + lift),
-        ) {
-            Icon(painterResource(R.drawable.ic_add), contentDescription = stringResource(R.string.button_add_city))
-        }
+        // A pill with its words, centred over the navigation bar, above a showing snackbar (the owner, 1 Dec 2026; decisions-m3 item 9)
+        MainActionButton(R.drawable.ic_add, stringResource(R.string.button_add_city), onClick = onAddCity, modifier = Modifier.align(Alignment.BottomCenter).mainActionPlace(systemBar = false))
     }
 }
 
@@ -307,7 +301,7 @@ private fun CityRow(name: String, difference: String, time: String, shape: Shape
             horizontalArrangement = Arrangement.spacedBy(16.dp),
         ) {
             if (home) {
-                RowIcon(R.drawable.ic_home_filled)
+                RowIcon(R.drawable.ic_home)
             }
             Column(Modifier.weight(1f)) {
                 Text(name, style = MaterialTheme.typography.bodyLarge, maxLines = 2, overflow = TextOverflow.Ellipsis)

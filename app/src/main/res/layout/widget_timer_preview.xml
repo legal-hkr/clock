@@ -29,7 +29,7 @@
                 android:layout_width="20dp"
                 android:layout_height="20dp"
                 android:importantForAccessibility="no"
-                android:src="@drawable/ic_hourglass_empty"
+                android:src="@drawable/ic_hourglass"
                 android:tint="@android:color/white" />
 
             <TextView

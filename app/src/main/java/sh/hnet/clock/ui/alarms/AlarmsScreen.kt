@@ -2,7 +2,6 @@
 
 package sh.hnet.clock.ui.alarms
 
-import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -16,7 +15,6 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
-import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.SnackbarDuration
@@ -61,15 +59,16 @@ import sh.hnet.clock.reliability.Problem
 import sh.hnet.clock.reliability.Reliability
 import sh.hnet.clock.reliability.Ringing
 import sh.hnet.clock.ring.SoundChoice
+import sh.hnet.clock.ui.components.MainActionButton
 import sh.hnet.clock.ui.components.ProblemCard
+import sh.hnet.clock.ui.components.mainActionPlace
 import sh.hnet.clock.ui.components.rememberProblemFix
 import sh.hnet.clock.ui.components.rememberReliability
 import sh.hnet.clock.ui.settings.rememberSystemSounds
 import sh.hnet.clock.ui.settings.soundGoneText
 import sh.hnet.clock.ui.components.DestinationScaffold
 import sh.hnet.clock.ui.components.EmptyState
-import sh.hnet.clock.ui.components.FAB_CLEARANCE
-import sh.hnet.clock.ui.components.LocalSnackbarLift
+import sh.hnet.clock.ui.components.MAIN_ACTION_CLEARANCE
 import sh.hnet.clock.ui.components.SwipeToRemove
 import sh.hnet.clock.ui.components.TimeFormats
 import sh.hnet.clock.ui.components.groupShapes
@@ -139,11 +138,11 @@ fun AlarmsScreen(onOpenSettings: () -> Unit, onOpenAlarm: (Long) -> Unit, onOpen
     DestinationScaffold(stringResource(R.string.label_nav_alarms), onOpenSettings, subtitle = subtitle, subtitleColor = if (problem != null) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurfaceVariant) {
         if (shown.isEmpty()) {
             // The app's mark in one color: the launcher icon's monochrome layer, whose face is about 60 dp at this size
-            EmptyState(R.drawable.ic_launcher_monochrome, stringResource(R.string.msg_empty_alarms), Modifier.padding(bottom = FAB_CLEARANCE), iconSize = 108.dp)
+            EmptyState(R.drawable.ic_launcher_monochrome, stringResource(R.string.msg_empty_alarms), Modifier.padding(bottom = MAIN_ACTION_CLEARANCE), iconSize = 108.dp)
         } else {
             LazyColumn(
                 Modifier.fillMaxSize(),
-                contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 8.dp, bottom = FAB_CLEARANCE),
+                contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 8.dp, bottom = MAIN_ACTION_CLEARANCE),
                 verticalArrangement = Arrangement.spacedBy(2.dp),
             ) {
                 problem?.let { item(key = "problem", contentType = "problem") { ProblemCard(it, Ringing.ALARMS, { fix(it) }, Modifier.animateItem().padding(bottom = 14.dp)) } }
@@ -169,10 +168,8 @@ fun AlarmsScreen(onOpenSettings: () -> Unit, onOpenAlarm: (Long) -> Unit, onOpen
                 }
             }
         }
-        val lift by animateDpAsState(LocalSnackbarLift.current, MaterialTheme.motionScheme.defaultSpatialSpec())
-        FloatingActionButton(onClick = { adding = true }, modifier = Modifier.align(Alignment.BottomEnd).padding(end = 16.dp, bottom = 16.dp + lift)) {
-            Icon(painterResource(R.drawable.ic_add), contentDescription = stringResource(R.string.button_add_alarm))
-        }
+        // A pill with its words, centred over the navigation bar, above a showing snackbar (the owner, 1 Dec 2026; decisions-m3 item 9)
+        MainActionButton(R.drawable.ic_add, stringResource(R.string.button_add_alarm), onClick = { adding = true }, modifier = Modifier.align(Alignment.BottomCenter).mainActionPlace(systemBar = false))
     }
 
     if (adding) {

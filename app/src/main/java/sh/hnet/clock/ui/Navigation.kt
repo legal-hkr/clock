@@ -6,12 +6,12 @@ import androidx.navigation3.runtime.NavKey
 import kotlinx.serialization.Serializable
 import sh.hnet.clock.R
 
-/** Navigation bar destinations, in the bar's order. */
+/** Navigation bar destinations, in the bar's order. The app's icons are filled (the owner, 1 Dec 2026; decisions-m3 item 8), an unselected destination keeps the outlined one as M3's bar draws it. */
 enum class Tab(@param:StringRes val label: Int, @param:DrawableRes val icon: Int, @param:DrawableRes val selectedIcon: Int) {
-    ALARMS(R.string.label_nav_alarms, R.drawable.ic_alarm, R.drawable.ic_alarm_filled),
-    CLOCK(R.string.label_nav_clock, R.drawable.ic_schedule, R.drawable.ic_schedule_filled),
-    TIMER(R.string.label_nav_timer, R.drawable.ic_hourglass_empty, R.drawable.ic_hourglass_empty_filled),
-    STOPWATCH(R.string.label_nav_stopwatch, R.drawable.ic_timer, R.drawable.ic_timer_filled),
+    ALARMS(R.string.label_nav_alarms, R.drawable.ic_alarm_outlined, R.drawable.ic_alarm),
+    CLOCK(R.string.label_nav_clock, R.drawable.ic_schedule_outlined, R.drawable.ic_schedule),
+    TIMER(R.string.label_nav_timer, R.drawable.ic_hourglass_outlined, R.drawable.ic_hourglass),
+    STOPWATCH(R.string.label_nav_stopwatch, R.drawable.ic_timer_outlined, R.drawable.ic_timer),
 }
 
 /** Pages of the one back stack: the destinations (with the navigation bar) and what opens over them. */

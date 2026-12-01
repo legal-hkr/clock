@@ -138,7 +138,7 @@ class RingService : Service() {
      * in front (§3.6.7): the same notification without the page or a heads-up.
      */
     private fun timerNotification(ringing: List<Timer>, quiet: Boolean): Notification {
-        val builder = base(if (quiet) Notifications.CHANNEL_TIMERS else Notifications.CHANNEL_RINGING_TIMERS, R.drawable.ic_hourglass_empty, Tab.TIMER, page = !quiet)
+        val builder = base(if (quiet) Notifications.CHANNEL_TIMERS else Notifications.CHANNEL_RINGING_TIMERS, R.drawable.ic_hourglass, Tab.TIMER, page = !quiet)
         if (ringing.isEmpty()) return builder.setContentTitle(getString(R.string.label_nav_timer)).build()
         val now = (application as ClockApplication).timers.now()
         val single = ringing.singleOrNull()

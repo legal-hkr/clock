@@ -36,7 +36,7 @@ class TimerNotifications(private val context: Context) {
 
     private fun build(timer: Timer, now: Moment, promoted: Boolean): Notification {
         val builder = Notification.Builder(context, Notifications.CHANNEL_TIMERS)
-            .setSmallIcon(R.drawable.ic_hourglass_empty)
+            .setSmallIcon(R.drawable.ic_hourglass)
             .setContentTitle(timerName(context.resources, timer))
             .setContentIntent(Notifications.open(context, Tab.TIMER))
             .setCategory(Notification.CATEGORY_ALARM)
