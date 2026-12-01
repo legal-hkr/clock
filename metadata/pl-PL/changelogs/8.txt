@@ -1,0 +1,6 @@
+v0.3.5
+
+Zmiany:
+- „Dodaj alarm” i „Dodaj miasto” to teraz przyciski z podpisem na środku u dołu
+- Ikony są wypełnione, jak w nowszych aplikacjach Androida; ikony niewybranych lub nieustawionych elementów pozostają obrysowane
+- Minutnik ma nową klepsydrę, również wypełnioną

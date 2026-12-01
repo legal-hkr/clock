@@ -1,0 +1,6 @@
+v0.3.5
+
+Changes:
+- “Add alarm” and “Add city” are now labeled buttons at the bottom center
+- Icons are now filled, as in newer Android apps; icons for unselected or unset items stay outlined
+- The timer has a new, filled hourglass icon
