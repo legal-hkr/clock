@@ -1,12 +1,15 @@
 package sh.hnet.clock
 
 import android.content.Context
+import androidx.datastore.core.handlers.ReplaceFileCorruptionHandler
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.emptyPreferences
 import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import sh.hnet.clock.backup.BackupSettings
@@ -14,17 +17,21 @@ import sh.hnet.clock.ring.SoundChoice
 import sh.hnet.clock.time.zoneOrNull
 import sh.hnet.clock.ui.Tab
 
-private val Context.settings by preferencesDataStore("settings")
+// A damaged file starts over with the defaults rather than taking the app down on every start
+private val Context.settings by preferencesDataStore("settings", corruptionHandler = ReplaceFileCorruptionHandler { emptyPreferences() })
 
 /** Gradually increase volume: Off, 15 s, 30 s, 1 min, 2 min, 5 min (SPEC §3.9.1). */
 val GRADUAL_CHOICES = listOf(0, 15, 30, 60, 120, 300)
 
 /** Choices the user made in the UI that outlive the process (app-private, not backed up by the system). */
 class Preferences(private val context: Context) {
+    /** The store, or the defaults when it can't be read. */
+    private val data: Flow<androidx.datastore.preferences.core.Preferences> = context.settings.data.catch { emit(emptyPreferences()) }
+
     private val lastDestinationKey = stringPreferencesKey("last_destination")
 
     /** The destination used last, which the app opens on (SPEC §3.1.4); Alarms before any. A memory, not a setting. */
-    val lastDestination: Flow<Tab> = context.settings.data.map { prefs ->
+    val lastDestination: Flow<Tab> = data.map { prefs ->
         prefs[lastDestinationKey]?.let { name -> Tab.entries.firstOrNull { it.name == name } } ?: Tab.ALARMS
     }
 
@@ -33,14 +40,14 @@ class Preferences(private val context: Context) {
     private val showSecondsKey = booleanPreferencesKey("show_seconds")
 
     /** Seconds after the local time on the Clock destination (SPEC §3.9.3); off by default. */
-    val showSeconds: Flow<Boolean> = context.settings.data.map { it[showSecondsKey] ?: false }
+    val showSeconds: Flow<Boolean> = data.map { it[showSecondsKey] ?: false }
 
     suspend fun setShowSeconds(on: Boolean) = context.settings.edit { it[showSecondsKey] = on }
 
     private val homeClockKey = booleanPreferencesKey("home_clock")
 
     /** The Home row while the phone is on another time than home (SPEC §3.5.6); on by default. */
-    val homeClock: Flow<Boolean> = context.settings.data.map { it[homeClockKey] ?: true }
+    val homeClock: Flow<Boolean> = data.map { it[homeClockKey] ?: true }
 
     suspend fun setHomeClock(on: Boolean) = context.settings.edit { it[homeClockKey] = on }
 
@@ -48,7 +55,7 @@ class Preferences(private val context: Context) {
     private val timerSoundTitleKey = stringPreferencesKey("timer_sound_title")
 
     /** What an ended timer plays (SPEC §3.9.2); the phone's default alarm sound unless chosen. */
-    val timerSound: Flow<SoundChoice> = context.settings.data.map { SoundChoice.decode(it[timerSoundKey], it[timerSoundTitleKey]) }
+    val timerSound: Flow<SoundChoice> = data.map { SoundChoice.decode(it[timerSoundKey], it[timerSoundTitleKey]) }
 
     suspend fun setTimerSound(sound: SoundChoice) = context.settings.edit { prefs ->
         prefs[timerSoundKey] = sound.encode()
@@ -58,21 +65,21 @@ class Preferences(private val context: Context) {
     private val timerVibrationKey = booleanPreferencesKey("timer_vibration")
 
     /** Vibration with an ended timer; on by default. A silent timer vibrates whatever this says (§3.3.6). */
-    val timerVibration: Flow<Boolean> = context.settings.data.map { it[timerVibrationKey] ?: true }
+    val timerVibration: Flow<Boolean> = data.map { it[timerVibrationKey] ?: true }
 
     suspend fun setTimerVibration(on: Boolean) = context.settings.edit { it[timerVibrationKey] = on }
 
     private val timerGradualKey = intPreferencesKey("timer_gradual_seconds")
 
     /** Seconds over which an ended timer's sound rises; 0 (off) by default. */
-    val timerGradual: Flow<Int> = context.settings.data.map { prefs -> (prefs[timerGradualKey] ?: 0).takeIf { it in GRADUAL_CHOICES } ?: 0 }
+    val timerGradual: Flow<Int> = data.map { prefs -> (prefs[timerGradualKey] ?: 0).takeIf { it in GRADUAL_CHOICES } ?: 0 }
 
     suspend fun setTimerGradual(seconds: Int) = context.settings.edit { it[timerGradualKey] = seconds }
 
     private val homeZoneKey = stringPreferencesKey("home_zone")
 
     /** The home time zone's id; null until [ensureHomeZone] has noted one. */
-    val homeZone: Flow<String?> = context.settings.data.map { it[homeZoneKey] }
+    val homeZone: Flow<String?> = data.map { it[homeZoneKey] }
 
     suspend fun setHomeZone(zoneId: String) = context.settings.edit { it[homeZoneKey] = zoneId }
 
@@ -97,7 +104,7 @@ class Preferences(private val context: Context) {
 
     /** The settings as a backup holds them. */
     suspend fun backupSettings(): BackupSettings {
-        val prefs = context.settings.data.first()
+        val prefs = data.first()
         return BackupSettings(
             clock = BackupSettings.Clock(
                 showSeconds = prefs[showSecondsKey] ?: false,

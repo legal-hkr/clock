@@ -1,15 +1,19 @@
 package sh.hnet.clock.data
 
 import android.content.Context
+import androidx.datastore.core.handlers.ReplaceFileCorruptionHandler
 import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.emptyPreferences
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import sh.hnet.clock.widget.Widgets
 
-private val Context.cities by preferencesDataStore("cities")
+// A damaged file starts over without cities rather than taking the app down on every start
+private val Context.cities by preferencesDataStore("cities", corruptionHandler = ReplaceFileCorruptionHandler { emptyPreferences() })
 
 /**
  * The user's cities on the Clock destination: zone ids in the user's order. Data, not settings –
@@ -18,7 +22,7 @@ private val Context.cities by preferencesDataStore("cities")
 class CityStore(private val context: Context) {
     private val key = stringPreferencesKey("zone_ids")
 
-    val zoneIds: Flow<List<String>> = context.cities.data.map { prefs -> decode(prefs[key]) }
+    val zoneIds: Flow<List<String>> = context.cities.data.catch { emit(emptyPreferences()) }.map { prefs -> decode(prefs[key]) }
 
     suspend fun current(): List<String> = zoneIds.first()
 
