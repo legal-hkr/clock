@@ -41,8 +41,8 @@ android {
     }
     androidResources {
         generateLocaleConfig = true
-        // Libraries' translations limited to the app's languages
-        localeFilters += listOf("en", "pl")
+        // Libraries' translations limited to the app's languages; the libraries' Chinese is per region, so all three are kept (as Music)
+        localeFilters += listOf("en", "de", "es", "fr", "ja", "pl", "zh", "zh-rCN", "zh-rTW", "zh-rHK")
     }
     // F-Droid: no dependency metadata blob in the APK
     dependenciesInfo {

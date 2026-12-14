@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">時計</string>
+
+    <!-- Common -->
+    <string name="button_cancel">キャンセル</string>
+    <string name="button_close">閉じる</string>
+    <string name="button_copy">コピー</string>
+    <string name="button_next">次へ</string>
+    <string name="button_replace">置き換える</string>
+    <string name="button_restore">復元</string>
+    <string name="button_save">保存</string>
+    <string name="button_show">表示</string>
+    <string name="button_undo">元に戻す</string>
+    <string name="content_description_back">戻る</string>
+    <string name="content_description_settings">設定</string>
+    <string name="msg_copied">コピーしました</string>
+    <string name="msg_no_browser">リンクを開くアプリがありません</string>
+
+    <!-- Destinations -->
+    <string name="label_nav_alarms">アラーム</string>
+    <string name="label_nav_clock">時計</string>
+    <string name="label_nav_timer">タイマー</string>
+    <string name="label_nav_stopwatch">ストップウォッチ</string>
+
+    <!-- Alarms -->
+    <string name="msg_empty_alarms">アラームはまだありません</string>
+    <string name="button_add_alarm">アラームを追加</string>
+    <string name="title_alarm">アラーム</string>
+    <string name="label_rings_in">%s後に鳴ります</string>
+    <string name="label_rings_in_less_than_minute">1 分以内に鳴ります</string>
+    <plurals name="label_duration_days">
+        <item quantity="other">%d 日</item>
+    </plurals>
+    <string name="label_no_alarms_on">オンのアラームはありません</string>
+    <string name="label_every_day">毎日</string>
+    <string name="label_weekdays">平日</string>
+    <string name="label_weekends">週末</string>
+    <string name="label_once">1 回のみ</string>
+    <string name="label_today">今日</string>
+    <string name="label_state_on">オン</string>
+    <string name="label_state_off">オフ</string>
+    <string name="msg_snoozed_until">%s までスヌーズ中</string>
+    <string name="msg_missed">見逃したアラーム: %s</string>
+    <string name="msg_skipping">スキップ: %s</string>
+    <string name="button_dismiss">閉じる</string>
+    <string name="msg_alarm_deleted"><![CDATA[アラーム <b>%s</b> を削除しました]]></string>
+    <string name="title_select_time">時刻を選択</string>
+    <string name="label_repeat">繰り返し</string>
+    <string name="label_repeat_on">繰り返す曜日</string>
+    <string name="label_date">日付</string>
+    <string name="label_none">なし</string>
+    <string name="label_skip_next">次回をスキップ</string>
+    <string name="button_delete_alarm">アラームを削除</string>
+    <string name="content_description_next_alarm">次のアラーム</string>
+
+    <!-- Ringing -->
+    <string name="button_snooze">スヌーズ</string>
+    <plurals name="label_minutes_count">
+        <item quantity="other">%d 分</item>
+    </plurals>
+    <string name="label_slide_to_stop">スライドして停止</string>
+    <string name="content_description_stop_alarm">アラームを停止</string>
+    <string name="title_alarm_at">%s のアラーム</string>
+    <string name="title_missed_alarm">見逃したアラーム</string>
+    <string name="label_channel_ringing_alarms">鳴っているアラーム</string>
+    <string name="label_channel_upcoming_alarms">まもなく鳴るアラーム</string>
+    <string name="label_channel_snoozed_alarms">スヌーズ中のアラーム</string>
+    <string name="label_channel_missed_alarms">見逃したアラーム</string>
+
+    <!-- Clock -->
+    <string name="button_add_city">都市を追加</string>
+    <string name="label_city_time">%sの時刻</string>
+    <string name="label_home_city">%s（自宅）</string>
+    <string name="label_same_time">同じ時刻</string>
+    <plurals name="label_hours_ahead">
+        <item quantity="other">%d 時間進み</item>
+    </plurals>
+    <plurals name="label_hours_behind">
+        <item quantity="other">%d 時間遅れ</item>
+    </plurals>
+    <string name="label_hm_ahead">%1$d 時間 %2$d 分進み</string>
+    <string name="label_hm_behind">%1$d 時間 %2$d 分遅れ</string>
+    <string name="label_min_ahead">%d 分進み</string>
+    <string name="label_min_behind">%d 分遅れ</string>
+    <string name="label_tomorrow">明日</string>
+    <string name="label_yesterday">昨日</string>
+    <string name="msg_city_removed"><![CDATA[<b>%s</b> を削除しました]]></string>
+    <string name="label_remove">削除</string>
+    <string name="label_move_up">上へ移動</string>
+    <string name="label_move_down">下へ移動</string>
+    <string name="label_move_to_top">先頭へ移動</string>
+    <string name="label_move_to_bottom">末尾へ移動</string>
+
+    <!-- Clock: adding a city -->
+    <string name="hint_search_city">都市を検索</string>
+    <string name="content_description_clear_search">検索をクリア</string>
+    <string name="label_added">追加済み</string>
+    <string name="msg_no_city"><![CDATA[<b>%s</b> に一致する都市はありません]]></string>
+    <string name="msg_no_city_help">このアプリはスマートフォンのタイムゾーン一覧にある都市を認識します。同じタイムゾーンの大きな都市か、国名で検索してみてください。</string>
+
+    <!-- Stopwatch -->
+    <string name="label_running">実行中</string>
+    <string name="label_paused">一時停止中</string>
+    <string name="button_start">開始</string>
+    <string name="button_pause">一時停止</string>
+    <string name="button_resume">再開</string>
+    <string name="button_reset">リセット</string>
+    <string name="button_lap">ラップ</string>
+    <plurals name="label_laps">
+        <item quantity="other">%d ラップ</item>
+    </plurals>
+    <string name="label_lap_n">ラップ %d</string>
+    <string name="label_lap">ラップ</string>
+    <string name="label_total">合計</string>
+    <string name="label_fastest">最速</string>
+    <string name="label_slowest">最遅</string>
+    <string name="content_description_share_laps">ラップを共有</string>
+    <string name="msg_stopwatch_reset">ストップウォッチをリセットしました</string>
+
+    <!-- Timer -->
+    <string name="label_timer_unnamed">タイマー（%s）</string>
+    <plurals name="label_timers_running">
+        <item quantity="other">実行中: %d</item>
+    </plurals>
+    <plurals name="label_timers_paused">
+        <item quantity="other">一時停止中: %d</item>
+    </plurals>
+    <plurals name="label_timers_ended">
+        <item quantity="other">終了: %d</item>
+    </plurals>
+    <string name="label_timer_ended">終了</string>
+    <string name="label_ends_at">%s に終了</string>
+    <string name="label_duration_h">%d 時間</string>
+    <string name="label_duration_min">%d 分</string>
+    <string name="label_duration_s">%d 秒</string>
+    <string name="content_description_backspace">最後の数字を削除</string>
+    <string name="label_clear">クリア</string>
+    <string name="msg_enter_time_first">先に時間を入力してください</string>
+    <string name="button_new_timer">新しいタイマー</string>
+    <string name="button_stop">停止</string>
+    <string name="button_stop_all">すべて停止</string>
+    <string name="button_add_minute">1 分追加</string>
+    <string name="button_delete">削除</string>
+    <string name="label_label">ラベル</string>
+    <string name="content_description_timer_label">ラベル: %s。編集</string>
+    <string name="button_delete_timer">タイマーを削除</string>
+    <string name="msg_timer_deleted"><![CDATA[タイマー <b>%s</b> を削除しました]]></string>
+    <string name="msg_timer_deleted_unnamed">タイマー（%s）を削除しました</string>
+    <plurals name="title_timers_ended">
+        <item quantity="other">%d 個のタイマーが終了しました</item>
+    </plurals>
+    <string name="label_timer_of">タイマー: %s</string>
+    <string name="label_channel_timers">タイマー</string>
+    <string name="label_channel_ringing_timers">鳴っているタイマー</string>
+
+    <!-- Timer presets -->
+    <string name="button_add_preset">プリセットを追加</string>
+    <string name="button_edit">編集</string>
+    <string name="title_timer_presets">タイマーのプリセット</string>
+    <string name="title_add_preset">プリセットを追加</string>
+    <string name="title_edit_preset">プリセットを編集</string>
+    <string name="label_name_optional">名前（省略可）</string>
+    <string name="title_discard_changes">変更を破棄しますか？</string>
+    <string name="button_keep_editing">編集を続ける</string>
+    <string name="button_discard">破棄</string>
+    <string name="msg_empty_presets">プリセットを使うと、1 回のタップでタイマーを開始できます。</string>
+    <string name="msg_preset_removed"><![CDATA[<b>%s</b> を削除しました]]></string>
+    <string name="content_description_reorder">%s を並べ替え</string>
+
+    <!-- Sound -->
+    <string name="title_timer_sound">タイマーの音</string>
+    <string name="label_alarm_volume">アラームの音量</string>
+    <string name="desc_alarm_volume">スマートフォンのアラーム音量。すべてのアラームとタイマーに適用されます</string>
+    <string name="error_volume_zero">0 になっています。アラームとタイマーが鳴りません。</string>
+    <string name="label_phone_default">スマートフォンのデフォルト</string>
+    <string name="label_phone_default_named">スマートフォンのデフォルト（%s）</string>
+    <string name="label_silent">サイレント</string>
+    <string name="desc_silent">バイブレーションのみ</string>
+    <string name="title_sounds_on_phone">このスマートフォンの音</string>
+    <string name="label_playing">再生中</string>
+
+    <!-- Settings -->
+    <string name="title_settings">設定</string>
+    <string name="title_settings_group_app">アプリ</string>
+    <string name="title_settings_group_data">データ</string>
+
+    <!-- Settings: alarms -->
+    <string name="label_alarms_summary">スヌーズ: %1$s、自動停止: %2$s</string>
+    <string name="label_value_never">なし</string>
+    <string name="title_ringing">鳴動</string>
+    <string name="label_snooze_length">スヌーズの長さ</string>
+    <string name="label_silence_after">自動停止までの時間</string>
+    <string name="label_never">なし</string>
+    <string name="label_volume_buttons">鳴動中の音量ボタン</string>
+    <string name="label_nothing">何もしない</string>
+    <string name="title_new_alarms">新しいアラーム</string>
+    <string name="title_before_alarm">アラームの前</string>
+    <string name="label_upcoming_notification">まもなく鳴るアラームの通知</string>
+    <string name="label_before">%s前</string>
+    <string name="title_alarm_sound">アラーム音</string>
+    <string name="title_new_alarm_sound">新しいアラームの音</string>
+
+    <!-- Settings: timers -->
+    <string name="title_settings_group_alarms_timers">アラームとタイマー</string>
+    <string name="title_settings_timers">タイマー</string>
+    <string name="label_sound_value">音: %s</string>
+    <string name="title_when_timer_ends">タイマー終了時</string>
+    <string name="label_sound">音</string>
+    <string name="label_vibration">バイブレーション</string>
+    <string name="desc_vibration_locked">「サイレント」の音では常にオン</string>
+    <string name="label_gradual_volume">音量を徐々に上げる</string>
+    <string name="label_off">オフ</string>
+    <string name="label_presets">プリセット</string>
+    <plurals name="label_preset_count">
+        <item quantity="other">%d 個のプリセット</item>
+    </plurals>
+
+    <!-- Settings: clock -->
+    <string name="title_settings_group_clock">時計</string>
+    <string name="title_settings_clock">時計</string>
+    <string name="label_clock_summary">秒: %1$s、自宅: %2$s</string>
+    <string name="label_value_on">オン</string>
+    <string name="label_value_off">オフ</string>
+    <string name="label_show_seconds">秒を表示</string>
+    <string name="desc_show_seconds">時計ページ</string>
+    <string name="title_traveling">旅行中</string>
+    <string name="label_home_clock">自宅の時計</string>
+    <string name="desc_home_clock">別のタイムゾーンにいるときに自宅の時刻を表示します</string>
+    <string name="label_home_zone">自宅のタイムゾーン</string>
+    <string name="msg_formats_note">時刻と日付の形式、12 時間制または 24 時間制、週の始まりの曜日は、スマートフォンの設定に従います。</string>
+
+    <!-- Settings: language -->
+    <string name="title_settings_language">言語</string>
+    <string name="language_system_default">システムのデフォルト</string>
+
+    <!-- Settings: reset -->
+    <string name="title_settings_reset">リセット</string>
+    <string name="desc_settings_reset_row">デフォルトの設定に戻す</string>
+    <string name="desc_settings_reset">すべての設定がデフォルトに戻り、アプリはシステムの言語で表示されます。アラーム、都市、タイマーのプリセットはそのまま残ります。</string>
+    <string name="button_restore_defaults">デフォルトに戻す</string>
+    <string name="title_confirm_restore_defaults">デフォルトに戻しますか？</string>
+    <string name="msg_confirm_restore_defaults">すべての設定がデフォルトに戻り、アプリはシステムの言語で表示されます。アラーム、都市、タイマーのプリセットは変更されません。</string>
+    <string name="msg_defaults_restored">デフォルトの設定に戻しました</string>
+
+    <!-- Settings: backup and restore -->
+    <string name="title_backup_restore">バックアップと復元</string>
+    <string name="msg_backup_intro">バックアップには、アラーム、都市、タイマーのプリセット、設定が含まれます。</string>
+    <string name="label_create_backup">バックアップを作成</string>
+    <string name="label_saving_backup">保存しています…</string>
+    <string name="label_last_backup">前回のバックアップ: %s</string>
+    <string name="label_no_backup">バックアップはまだありません</string>
+    <string name="label_restore_backup">バックアップから復元</string>
+    <string name="desc_restore_backup">アラーム、都市、タイマーのプリセット、設定を置き換えます</string>
+    <string name="msg_backup_saved"><![CDATA[バックアップを <b>%s</b> として保存しました]]></string>
+    <string name="error_backup_write"><![CDATA[<b>%s</b> を書き込めませんでした。]]></string>
+    <string name="title_restore_confirm">アラーム、都市、設定を置き換えますか？</string>
+    <string name="msg_restore_from"><![CDATA[<b>%1$s</b> – %2$s にバージョン %3$s で作成。内容:]]></string>
+    <string name="msg_restore_settings">設定</string>
+    <string name="msg_restore_alarms">アラーム: %d</string>
+    <string name="msg_restore_cities">都市: %d</string>
+    <string name="msg_restore_presets">タイマーのプリセット: %d</string>
+    <string name="msg_restore_replaces">現在のアラーム、都市、タイマーのプリセット、設定は置き換えられます。実行中のタイマーとストップウォッチは動作を続けます。</string>
+    <string name="msg_restored">アラーム、都市、タイマーのプリセット、設定を復元しました</string>
+    <string name="error_backup_not_ours"><![CDATA[<b>%s</b> はこのアプリのバックアップではありません。]]></string>
+    <string name="error_backup_newer">このバックアップは新しいバージョンのアプリで作成されました。復元するにはアプリを更新してください。</string>
+    <string name="error_backup_unreadable"><![CDATA[<b>%s</b> を読み込めませんでした。]]></string>
+
+    <!-- First run -->
+    <string name="title_welcome_wizard">時計へようこそ</string>
+    <string name="msg_welcome">アラーム、世界時計、タイマー、ストップウォッチ。このアプリはインターネットに接続せず、スマートフォンの位置もわかりません。</string>
+    <string name="label_welcome_question">何をしますか？</string>
+    <string name="label_welcome_start">新しく始める</string>
+    <string name="desc_welcome_start">最初のアラームを設定</string>
+    <string name="label_welcome_restore">バックアップを復元</string>
+    <string name="desc_welcome_restore">アラーム、都市、タイマーのプリセット、設定を復元します</string>
+    <string name="label_backup_brings_back">このアプリで作成したバックアップを選択してください。復元される内容:</string>
+    <string name="desc_backup_item_alarms">曜日、ラベル、音を含む</string>
+    <string name="label_backup_item_cities">都市</string>
+    <string name="desc_backup_item_cities">設定した順序で</string>
+    <string name="label_backup_item_presets">タイマーのプリセット</string>
+    <string name="desc_backup_item_presets">設定した順序で</string>
+    <string name="label_backup_item_settings">設定</string>
+    <string name="desc_backup_item_settings">言語以外のすべての設定</string>
+    <string name="label_backup_unnamed_file">名前なし</string>
+    <string name="label_backup_file_summary">アラーム: %1$d、都市: %2$d（%3$s）</string>
+    <string name="button_backup_choose_file">バックアップ ファイルを選択</string>
+    <string name="button_backup_choose_another">別のファイルを選択</string>
+    <string name="button_backup_change">変更</string>
+    <string name="error_backup_unreadable_title">ファイルを読み込めません</string>
+    <string name="error_backup_unreadable_body">%1$s を開けませんでした。別のファイルを選択してください。</string>
+    <string name="error_backup_not_ours_title">このアプリのバックアップではありません</string>
+    <string name="error_backup_not_ours_body">%1$s にはこのアプリのデータが含まれていません。設定で作成したバックアップを選択してください。</string>
+    <string name="error_backup_newer_title">このバックアップは復元できません</string>
+    <string name="error_backup_newer_body">%1$s は新しいバージョンのアプリで作成されています。アプリを更新するか、別のファイルを選択してください。</string>
+
+    <!-- Settings: about -->
+    <string name="title_settings_about">このアプリについて</string>
+    <string name="label_version_value">バージョン %s</string>
+    <string name="title_about_license">ライセンス</string>
+    <string name="msg_license_english_only">法的拘束力を持つのは英語の原文のみです。</string>
+    <string name="title_about_source">ソースコード</string>
+    <string name="label_licenses">オープンソース ライセンス</string>
+    <string name="desc_licenses">このアプリで使用しているオープンソース コンポーネント</string>
+    <string name="msg_about_privacy">このアプリはインターネットにアクセスせず、スマートフォンの位置もファイルも参照しません。</string>
+    <string name="whats_new_title">新機能</string>
+    <string name="whats_new_badge">NEW</string>
+    <plurals name="whats_new_row_supporting">
+        <item quantity="other">バージョン %1$s、%2$d 件の変更</item>
+    </plurals>
+    <string name="whats_new_updated_snackbar">バージョン %1$s に更新しました</string>
+
+    <!-- Reliability -->
+    <string name="title_problem_notifications">通知がオフになっています</string>
+    <string name="msg_problem_notifications">通知がないと、アラームを鳴らすことも表示することもできません。</string>
+    <string name="msg_problem_notifications_timer">通知がないと、タイマーの終了をお知らせできません。</string>
+    <string name="button_problem_notifications">通知を許可</string>
+    <string name="title_problem_full_screen">全画面のアラームがオフになっています</string>
+    <string name="msg_problem_full_screen">ロック中のスマートフォンでは、アラームが小さな通知としてしか表示されません。</string>
+    <string name="msg_problem_full_screen_timer">ロック中のスマートフォンでは、タイマーの終了が小さな通知としてしか表示されません。</string>
+    <string name="button_problem_full_screen">全画面表示を許可</string>
+    <string name="title_problem_dnd">サイレント モードでアラームが鳴りません</string>
+    <string name="msg_problem_dnd">「完全サイレント」がオンのため、アラームとタイマーの音が鳴りません。</string>
+    <string name="button_problem_dnd">サイレント モードを開く</string>
+    <string name="title_problem_battery">バッテリーの使用が制限されています</string>
+    <string name="msg_problem_battery">アラームが鳴る前にスマートフォンがアプリを停止する可能性があります。</string>
+    <string name="msg_problem_battery_timer">タイマーが終了する前にスマートフォンがアプリを停止する可能性があります。</string>
+    <string name="button_problem_battery">アプリの設定を開く</string>
+    <string name="title_problem_volume">アラームの音量が 0 です</string>
+    <string name="msg_problem_volume">アラームとタイマーが鳴りません。</string>
+    <string name="button_problem_volume">音量を上げる</string>
+    <string name="msg_alarms_cant_ring">アラームが鳴りません</string>
+    <string name="msg_alarms_may_not_ring">アラームが鳴らない可能性があります</string>
+    <string name="title_reliability">アラームの信頼性</string>
+    <string name="msg_reliability_ok">問題はありません</string>
+    <plurals name="msg_reliability_problems">
+        <item quantity="other">%d 件の問題でアラームが鳴らない可能性があります</item>
+    </plurals>
+    <plurals name="label_problem_count">
+        <item quantity="other">%d 件の問題</item>
+    </plurals>
+    <string name="label_check_notifications">通知</string>
+    <string name="label_check_full_screen">全画面のアラーム</string>
+    <string name="label_check_dnd">サイレント モード</string>
+    <string name="label_check_battery">バッテリーの使用</string>
+    <string name="label_allowed">許可済み</string>
+    <string name="error_check_notifications">オフ。アラームとタイマーが鳴りません。</string>
+    <string name="error_check_full_screen">オフ。ロック中はアラームが小さな通知としてしか表示されません。</string>
+    <string name="label_dnd_ok">アラームを許可</string>
+    <string name="error_check_dnd">完全サイレント。アラームの音が鳴りません。</string>
+    <string name="label_battery_ok">制限なし</string>
+    <string name="error_check_battery">制限あり。スマートフォンがアプリを停止する可能性があります。</string>
+    <string name="msg_sound_gone">%1$s はこのスマートフォンにありません。代わりにデフォルトの音（%2$s）が鳴ります。</string>
+    <string name="msg_sound_gone_unnamed">%1$s はこのスマートフォンにありません。代わりにデフォルトの音が鳴ります。</string>
+    <string name="msg_sound_gone_card"><![CDATA[<b>%s</b> はこのスマートフォンにありません。別の音を選択するまで、スマートフォンのデフォルトの音が鳴ります。]]></string>
+    <string name="button_choose">選択</string>
+
+    <!-- Widgets -->
+    <string name="widget_digital_name">デジタル時計</string>
+    <string name="widget_digital_description">時刻、日付、次のアラーム</string>
+    <string name="widget_digital_round_name">丸いデジタル時計</string>
+    <string name="widget_digital_round_description">シェイプ内に時刻を表示（システムの色）</string>
+    <string name="widget_bare_digital_name">デジタル時計（背景なし）</string>
+    <string name="widget_bare_digital_description">時刻、日付、アラームを壁紙の上に表示</string>
+    <string name="widget_bare_small_name">小さいデジタル時計（背景なし）</string>
+    <string name="widget_bare_small_description">時と分を上下に、壁紙の上に表示</string>
+    <string name="widget_bare_analog_name">アナログ時計（背景なし）</string>
+    <string name="widget_bare_analog_description">針だけを壁紙の上に表示</string>
+    <string name="label_see_through">半透明の背景</string>
+    <string name="desc_see_through">シェイプから壁紙が透けて見えます</string>
+    <string name="widget_analog_name">アナログ時計</string>
+    <string name="widget_analog_description">システムの色の文字盤</string>
+    <string name="widget_bare_world_name">世界時計（背景なし）</string>
+    <string name="widget_bare_world_description">選んだ都市の時刻を壁紙の上に表示</string>
+    <string name="widget_timer_more">他 %d 件</string>
+    <string name="widget_world_tomorrow">%s、明日</string>
+    <string name="widget_world_yesterday">%s、昨日</string>
+    <string name="widget_world_name">世界時計</string>
+    <string name="widget_world_description">選んだ都市の時刻</string>
+    <string name="widget_stopwatch_description">ホーム画面から開始、一時停止、ラップの記録</string>
+    <string name="widget_stopwatch_lap">ラップ %1$d: %2$s</string>
+    <string name="widget_preview_lap_1">ラップ 1</string>
+    <string name="widget_preview_lap_2">ラップ 2</string>
+    <string name="widget_preview_lap_3">ラップ 3</string>
+    <string name="widget_timer_name">タイマー</string>
+    <string name="widget_timer_description">ホーム画面からプリセットを開始</string>
+    <string name="widget_world_empty">アプリで都市を追加してください</string>
+    <string name="widget_alarm_may_not_ring">アラームが鳴らない可能性があります（%s）</string>
+    <string name="widget_preview_city_1">レイキャビク</string>
+    <string name="widget_preview_city_2">ニューヨーク</string>
+    <string name="widget_preview_city_3">東京</string>
+    <string name="widget_preview_preset_1">お茶</string>
+    <string name="widget_preview_preset_2">パスタ</string>
+    <string name="widget_preview_preset_3">卵</string>
+    <string name="widget_preview_preset_4">昼寝</string>
+</resources>

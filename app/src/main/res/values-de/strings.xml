@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Uhr</string>
+
+    <!-- Common -->
+    <string name="button_cancel">Abbrechen</string>
+    <string name="button_close">Schließen</string>
+    <string name="button_copy">Kopieren</string>
+    <string name="button_next">Weiter</string>
+    <string name="button_replace">Ersetzen</string>
+    <string name="button_restore">Wiederherstellen</string>
+    <string name="button_save">Speichern</string>
+    <string name="button_show">Anzeigen</string>
+    <string name="button_undo">Rückgängig</string>
+    <string name="content_description_back">Zurück</string>
+    <string name="content_description_settings">Einstellungen</string>
+    <string name="msg_copied">Kopiert</string>
+    <string name="msg_no_browser">Keine App zum Öffnen des Links</string>
+
+    <!-- Destinations -->
+    <string name="label_nav_alarms">Wecker</string>
+    <string name="label_nav_clock">Uhr</string>
+    <string name="label_nav_timer">Timer</string>
+    <string name="label_nav_stopwatch">Stoppuhr</string>
+
+    <!-- Alarms -->
+    <string name="msg_empty_alarms">Noch keine Wecker</string>
+    <string name="button_add_alarm">Wecker hinzufügen</string>
+    <string name="title_alarm">Wecker</string>
+    <string name="label_rings_in">Klingelt in %s</string>
+    <string name="label_rings_in_less_than_minute">Klingelt in weniger als einer Minute</string>
+    <plurals name="label_duration_days">
+        <item quantity="one">%d Tag</item>
+        <item quantity="other">%d Tage</item>
+    </plurals>
+    <string name="label_no_alarms_on">Kein Wecker aktiv</string>
+    <string name="label_every_day">Täglich</string>
+    <string name="label_weekdays">Werktags</string>
+    <string name="label_weekends">Am Wochenende</string>
+    <string name="label_once">Einmalig</string>
+    <string name="label_today">Heute</string>
+    <string name="label_state_on">An</string>
+    <string name="label_state_off">Aus</string>
+    <string name="msg_snoozed_until">Schlummern bis %s</string>
+    <string name="msg_missed">Verpasst: %s</string>
+    <string name="msg_skipping">Wird übersprungen: %s</string>
+    <string name="button_dismiss">Ausblenden</string>
+    <string name="msg_alarm_deleted"><![CDATA[Wecker <b>%s</b> gelöscht]]></string>
+    <string name="title_select_time">Uhrzeit auswählen</string>
+    <string name="label_repeat">Wiederholen</string>
+    <string name="label_repeat_on">Wiederholen am</string>
+    <string name="label_date">Datum</string>
+    <string name="label_none">Keine</string>
+    <string name="label_skip_next">Nächsten überspringen</string>
+    <string name="button_delete_alarm">Wecker löschen</string>
+    <string name="content_description_next_alarm">Nächster Wecker</string>
+
+    <!-- Ringing -->
+    <string name="button_snooze">Schlummern</string>
+    <plurals name="label_minutes_count">
+        <item quantity="one">%d Minute</item>
+        <item quantity="other">%d Minuten</item>
+    </plurals>
+    <string name="label_slide_to_stop">Zum Beenden schieben</string>
+    <string name="content_description_stop_alarm">Wecker beenden</string>
+    <string name="title_alarm_at">Wecker um %s</string>
+    <string name="title_missed_alarm">Verpasster Wecker</string>
+    <string name="label_channel_ringing_alarms">Klingelnde Wecker</string>
+    <string name="label_channel_upcoming_alarms">Anstehende Wecker</string>
+    <string name="label_channel_snoozed_alarms">Schlummernde Wecker</string>
+    <string name="label_channel_missed_alarms">Verpasste Wecker</string>
+
+    <!-- Clock -->
+    <string name="button_add_city">Stadt hinzufügen</string>
+    <string name="label_city_time">Uhrzeit: %s</string>
+    <string name="label_home_city">%s (Zuhause)</string>
+    <string name="label_same_time">Gleiche Uhrzeit</string>
+    <plurals name="label_hours_ahead">
+        <item quantity="one">%d Stunde voraus</item>
+        <item quantity="other">%d Stunden voraus</item>
+    </plurals>
+    <plurals name="label_hours_behind">
+        <item quantity="one">%d Stunde zurück</item>
+        <item quantity="other">%d Stunden zurück</item>
+    </plurals>
+    <string name="label_hm_ahead">%1$d Std. %2$d Min. voraus</string>
+    <string name="label_hm_behind">%1$d Std. %2$d Min. zurück</string>
+    <string name="label_min_ahead">%d Min. voraus</string>
+    <string name="label_min_behind">%d Min. zurück</string>
+    <string name="label_tomorrow">Morgen</string>
+    <string name="label_yesterday">Gestern</string>
+    <string name="msg_city_removed"><![CDATA[<b>%s</b> entfernt]]></string>
+    <string name="label_remove">Entfernen</string>
+    <string name="label_move_up">Nach oben</string>
+    <string name="label_move_down">Nach unten</string>
+    <string name="label_move_to_top">An den Anfang</string>
+    <string name="label_move_to_bottom">An das Ende</string>
+
+    <!-- Clock: adding a city -->
+    <string name="hint_search_city">Stadt suchen</string>
+    <string name="content_description_clear_search">Suche löschen</string>
+    <string name="label_added">Hinzugefügt</string>
+    <string name="msg_no_city"><![CDATA[Keine Stadt passt zu <b>%s</b>]]></string>
+    <string name="msg_no_city_help">Die App kennt die Städte aus der Zeitzonenliste des Telefons. Eine größere Stadt in derselben Zeitzone oder das Land kann helfen.</string>
+
+    <!-- Stopwatch -->
+    <string name="label_running">Läuft</string>
+    <string name="label_paused">Pausiert</string>
+    <string name="button_start">Starten</string>
+    <string name="button_pause">Pausieren</string>
+    <string name="button_resume">Fortsetzen</string>
+    <string name="button_reset">Zurücksetzen</string>
+    <string name="button_lap">Runde</string>
+    <plurals name="label_laps">
+        <item quantity="one">%d Runde</item>
+        <item quantity="other">%d Runden</item>
+    </plurals>
+    <string name="label_lap_n">Runde %d</string>
+    <string name="label_lap">Runde</string>
+    <string name="label_total">Gesamt</string>
+    <string name="label_fastest">Schnellste</string>
+    <string name="label_slowest">Langsamste</string>
+    <string name="content_description_share_laps">Runden teilen</string>
+    <string name="msg_stopwatch_reset">Stoppuhr zurückgesetzt</string>
+
+    <!-- Timer -->
+    <string name="label_timer_unnamed">Timer (%s)</string>
+    <plurals name="label_timers_running">
+        <item quantity="one">%d läuft</item>
+        <item quantity="other">%d laufen</item>
+    </plurals>
+    <plurals name="label_timers_paused">
+        <item quantity="one">%d pausiert</item>
+        <item quantity="other">%d pausiert</item>
+    </plurals>
+    <plurals name="label_timers_ended">
+        <item quantity="one">%d abgelaufen</item>
+        <item quantity="other">%d abgelaufen</item>
+    </plurals>
+    <string name="label_timer_ended">Abgelaufen</string>
+    <string name="label_ends_at">Endet um %s</string>
+    <string name="label_duration_h">%d Std.</string>
+    <string name="label_duration_min">%d Min.</string>
+    <string name="label_duration_s">%d Sek.</string>
+    <string name="content_description_backspace">Letzte Ziffer löschen</string>
+    <string name="label_clear">Leeren</string>
+    <string name="msg_enter_time_first">Zuerst eine Zeit eingeben</string>
+    <string name="button_new_timer">Neuer Timer</string>
+    <string name="button_stop">Beenden</string>
+    <string name="button_stop_all">Alle beenden</string>
+    <string name="button_add_minute">1 Minute hinzufügen</string>
+    <string name="button_delete">Löschen</string>
+    <string name="label_label">Label</string>
+    <string name="content_description_timer_label">Label: %s. Bearbeiten</string>
+    <string name="button_delete_timer">Timer löschen</string>
+    <string name="msg_timer_deleted"><![CDATA[Timer <b>%s</b> gelöscht]]></string>
+    <string name="msg_timer_deleted_unnamed">Timer (%s) gelöscht</string>
+    <plurals name="title_timers_ended">
+        <item quantity="one">%d Timer abgelaufen</item>
+        <item quantity="other">%d Timer abgelaufen</item>
+    </plurals>
+    <string name="label_timer_of">Timer: %s</string>
+    <string name="label_channel_timers">Timer</string>
+    <string name="label_channel_ringing_timers">Klingelnde Timer</string>
+
+    <!-- Timer presets -->
+    <string name="button_add_preset">Vorlage hinzufügen</string>
+    <string name="button_edit">Bearbeiten</string>
+    <string name="title_timer_presets">Timer-Vorlagen</string>
+    <string name="title_add_preset">Neue Vorlage</string>
+    <string name="title_edit_preset">Vorlage bearbeiten</string>
+    <string name="label_name_optional">Name (optional)</string>
+    <string name="title_discard_changes">Änderungen verwerfen?</string>
+    <string name="button_keep_editing">Weiter bearbeiten</string>
+    <string name="button_discard">Verwerfen</string>
+    <string name="msg_empty_presets">Vorlagen starten einen Timer mit einem Tippen.</string>
+    <string name="msg_preset_removed"><![CDATA[<b>%s</b> entfernt]]></string>
+    <string name="content_description_reorder">%s verschieben</string>
+
+    <!-- Sound -->
+    <string name="title_timer_sound">Timer-Ton</string>
+    <string name="label_alarm_volume">Weckerlautstärke</string>
+    <string name="desc_alarm_volume">Die Weckerlautstärke des Telefons, für alle Wecker und Timer</string>
+    <string name="error_volume_zero">Auf null. Wecker und Timer wären lautlos.</string>
+    <string name="label_phone_default">Standard des Telefons</string>
+    <string name="label_phone_default_named">Standard des Telefons (%s)</string>
+    <string name="label_silent">Lautlos</string>
+    <string name="desc_silent">Nur Vibration</string>
+    <string name="title_sounds_on_phone">Töne auf diesem Telefon</string>
+    <string name="label_playing">Wird abgespielt</string>
+
+    <!-- Settings -->
+    <string name="title_settings">Einstellungen</string>
+    <string name="title_settings_group_app">App</string>
+    <string name="title_settings_group_data">Daten</string>
+
+    <!-- Settings: alarms -->
+    <string name="label_alarms_summary">Schlummern: %1$s, stumm nach: %2$s</string>
+    <string name="label_value_never">nie</string>
+    <string name="title_ringing">Klingeln</string>
+    <string name="label_snooze_length">Schlummerdauer</string>
+    <string name="label_silence_after">Stumm nach</string>
+    <string name="label_never">Nie</string>
+    <string name="label_volume_buttons">Lautstärketasten beim Klingeln</string>
+    <string name="label_nothing">Nichts</string>
+    <string name="title_new_alarms">Neue Wecker</string>
+    <string name="title_before_alarm">Vor einem Wecker</string>
+    <string name="label_upcoming_notification">Benachrichtigung vor dem Wecker</string>
+    <string name="label_before">%s vorher</string>
+    <string name="title_alarm_sound">Weckton</string>
+    <string name="title_new_alarm_sound">Ton für neue Wecker</string>
+
+    <!-- Settings: timers -->
+    <string name="title_settings_group_alarms_timers">Wecker und Timer</string>
+    <string name="title_settings_timers">Timer</string>
+    <string name="label_sound_value">Ton: %s</string>
+    <string name="title_when_timer_ends">Wenn ein Timer abläuft</string>
+    <string name="label_sound">Ton</string>
+    <string name="label_vibration">Vibration</string>
+    <string name="desc_vibration_locked">Mit „Lautlos“ immer an</string>
+    <string name="label_gradual_volume">Lautstärke langsam erhöhen</string>
+    <string name="label_off">Aus</string>
+    <string name="label_presets">Vorlagen</string>
+    <plurals name="label_preset_count">
+        <item quantity="one">%d Vorlage</item>
+        <item quantity="other">%d Vorlagen</item>
+    </plurals>
+
+    <!-- Settings: clock -->
+    <string name="title_settings_group_clock">Uhr</string>
+    <string name="title_settings_clock">Uhr</string>
+    <string name="label_clock_summary">Sekunden: %1$s, Zuhause: %2$s</string>
+    <string name="label_value_on">an</string>
+    <string name="label_value_off">aus</string>
+    <string name="label_show_seconds">Sekunden anzeigen</string>
+    <string name="desc_show_seconds">Auf der Seite „Uhr“</string>
+    <string name="title_traveling">Auf Reisen</string>
+    <string name="label_home_clock">Uhr für Zuhause</string>
+    <string name="desc_home_clock">Zeigt die Uhrzeit zu Hause, solange das Telefon in einer anderen Zeitzone ist</string>
+    <string name="label_home_zone">Zeitzone zu Hause</string>
+    <string name="msg_formats_note">Zeit- und Datumsformat, 12- oder 24-Stunden-Format und der erste Wochentag richten sich nach den Einstellungen des Telefons.</string>
+
+    <!-- Settings: language -->
+    <string name="title_settings_language">Sprache</string>
+    <string name="language_system_default">Systemstandard</string>
+
+    <!-- Settings: reset -->
+    <string name="title_settings_reset">Zurücksetzen</string>
+    <string name="desc_settings_reset_row">Standardeinstellungen wiederherstellen</string>
+    <string name="desc_settings_reset">Alle Einstellungen kehren zu ihren Standardwerten zurück und die App folgt der Systemsprache. Wecker, Städte und Timer-Vorlagen bleiben erhalten.</string>
+    <string name="button_restore_defaults">Standardeinstellungen wiederherstellen</string>
+    <string name="title_confirm_restore_defaults">Standardeinstellungen wiederherstellen?</string>
+    <string name="msg_confirm_restore_defaults">Alle Einstellungen kehren zu ihren Standardwerten zurück und die App folgt der Systemsprache. Wecker, Städte und Timer-Vorlagen bleiben unverändert.</string>
+    <string name="msg_defaults_restored">Standardeinstellungen wiederhergestellt</string>
+
+    <!-- Settings: backup and restore -->
+    <string name="title_backup_restore">Sicherung und Wiederherstellung</string>
+    <string name="msg_backup_intro">Eine Sicherung enthält die Wecker, Städte, Timer-Vorlagen und Einstellungen.</string>
+    <string name="label_create_backup">Sicherung erstellen</string>
+    <string name="label_saving_backup">Wird gespeichert…</string>
+    <string name="label_last_backup">Letzte Sicherung: %s</string>
+    <string name="label_no_backup">Noch keine Sicherung</string>
+    <string name="label_restore_backup">Aus Sicherung wiederherstellen</string>
+    <string name="desc_restore_backup">Ersetzt Wecker, Städte, Timer-Vorlagen und Einstellungen</string>
+    <string name="msg_backup_saved"><![CDATA[Sicherung gespeichert als <b>%s</b>]]></string>
+    <string name="error_backup_write"><![CDATA[<b>%s</b> konnte nicht geschrieben werden.]]></string>
+    <string name="title_restore_confirm">Wecker, Städte und Einstellungen ersetzen?</string>
+    <string name="msg_restore_from"><![CDATA[<b>%1$s</b> – erstellt am %2$s mit Version %3$s. Enthält:]]></string>
+    <string name="msg_restore_settings">Einstellungen</string>
+    <string name="msg_restore_alarms">Wecker: %d</string>
+    <string name="msg_restore_cities">Städte: %d</string>
+    <string name="msg_restore_presets">Timer-Vorlagen: %d</string>
+    <string name="msg_restore_replaces">Die aktuellen Wecker, Städte, Timer-Vorlagen und Einstellungen werden ersetzt. Laufende Timer und die Stoppuhr laufen weiter.</string>
+    <string name="msg_restored">Wecker, Städte, Timer-Vorlagen und Einstellungen wiederhergestellt</string>
+    <string name="error_backup_not_ours"><![CDATA[<b>%s</b> ist keine Sicherung dieser App.]]></string>
+    <string name="error_backup_newer">Diese Sicherung stammt aus einer neueren Version der App. Zum Wiederherstellen die App aktualisieren.</string>
+    <string name="error_backup_unreadable"><![CDATA[<b>%s</b> konnte nicht gelesen werden.]]></string>
+
+    <!-- First run -->
+    <string name="title_welcome_wizard">Willkommen bei Uhr</string>
+    <string name="msg_welcome">Wecker, Weltuhr, Timer und Stoppuhr. Die App geht nie online und kennt den Standort des Telefons nicht.</string>
+    <string name="label_welcome_question">Wie soll es losgehen?</string>
+    <string name="label_welcome_start">Neu beginnen</string>
+    <string name="desc_welcome_start">Den ersten Wecker stellen</string>
+    <string name="label_welcome_restore">Sicherung wiederherstellen</string>
+    <string name="desc_welcome_restore">Wecker, Städte, Timer-Vorlagen und Einstellungen zurückholen</string>
+    <string name="label_backup_brings_back">Eine in dieser App erstellte Sicherung auswählen. Sie stellt wieder her:</string>
+    <string name="desc_backup_item_alarms">Mit Tagen, Labels und Tönen</string>
+    <string name="label_backup_item_cities">Städte</string>
+    <string name="desc_backup_item_cities">In der gewählten Reihenfolge</string>
+    <string name="label_backup_item_presets">Timer-Vorlagen</string>
+    <string name="desc_backup_item_presets">In der gewählten Reihenfolge</string>
+    <string name="label_backup_item_settings">Einstellungen</string>
+    <string name="desc_backup_item_settings">Alles aus den Einstellungen außer der Sprache</string>
+    <string name="label_backup_unnamed_file">unbenannt</string>
+    <string name="label_backup_file_summary">Wecker: %1$d, Städte: %2$d (%3$s)</string>
+    <string name="button_backup_choose_file">Sicherungsdatei auswählen</string>
+    <string name="button_backup_choose_another">Andere Datei auswählen</string>
+    <string name="button_backup_change">Ändern</string>
+    <string name="error_backup_unreadable_title">Datei kann nicht gelesen werden</string>
+    <string name="error_backup_unreadable_body">%1$s konnte nicht geöffnet werden. Bitte eine andere Datei auswählen.</string>
+    <string name="error_backup_not_ours_title">Keine Sicherung dieser App</string>
+    <string name="error_backup_not_ours_body">%1$s enthält keine Daten dieser App. Bitte eine in den Einstellungen erstellte Sicherung auswählen.</string>
+    <string name="error_backup_newer_title">Diese Sicherung kann nicht wiederhergestellt werden</string>
+    <string name="error_backup_newer_body">%1$s stammt aus einer neueren Version der App. Die App aktualisieren oder eine andere Datei auswählen.</string>
+
+    <!-- Settings: about -->
+    <string name="title_settings_about">Über</string>
+    <string name="label_version_value">Version %s</string>
+    <string name="title_about_license">Lizenz</string>
+    <string name="msg_license_english_only">Rechtsverbindlich ist nur der englische Originaltext.</string>
+    <string name="title_about_source">Quellcode</string>
+    <string name="label_licenses">Open-Source-Lizenzen</string>
+    <string name="desc_licenses">Von der App verwendete Open-Source-Komponenten</string>
+    <string name="msg_about_privacy">Die App hat keinen Zugriff auf das Internet, kennt den Standort des Telefons nicht und sieht keine Dateien.</string>
+    <string name="whats_new_title">Neuigkeiten</string>
+    <string name="whats_new_badge">Neu</string>
+    <plurals name="whats_new_row_supporting">
+        <item quantity="one">Version %1$s, %2$d Änderung</item>
+        <item quantity="other">Version %1$s, %2$d Änderungen</item>
+    </plurals>
+    <string name="whats_new_updated_snackbar">Aktualisiert auf %1$s</string>
+
+    <!-- Reliability -->
+    <string name="title_problem_notifications">Benachrichtigungen sind aus</string>
+    <string name="msg_problem_notifications">Ohne sie kann ein Wecker weder klingeln noch angezeigt werden.</string>
+    <string name="msg_problem_notifications_timer">Ohne sie meldet die App nicht, wenn ein Timer abläuft.</string>
+    <string name="button_problem_notifications">Benachrichtigungen erlauben</string>
+    <string name="title_problem_full_screen">Vollbildwecker sind aus</string>
+    <string name="msg_problem_full_screen">Auf einem gesperrten Telefon erscheint ein Wecker nur als kleine Benachrichtigung.</string>
+    <string name="msg_problem_full_screen_timer">Auf einem gesperrten Telefon erscheint ein abgelaufener Timer nur als kleine Benachrichtigung.</string>
+    <string name="button_problem_full_screen">Vollbildwecker erlauben</string>
+    <string name="title_problem_dnd">„Bitte nicht stören“ schaltet Wecker stumm</string>
+    <string name="msg_problem_dnd">Völlige Stille ist aktiv, daher geben Wecker und Timer keinen Ton von sich.</string>
+    <string name="button_problem_dnd">„Bitte nicht stören“ öffnen</string>
+    <string name="title_problem_battery">Akkunutzung ist eingeschränkt</string>
+    <string name="msg_problem_battery">Das Telefon kann die App beenden, bevor ein Wecker klingelt.</string>
+    <string name="msg_problem_battery_timer">Das Telefon kann die App beenden, bevor ein Timer abläuft.</string>
+    <string name="button_problem_battery">App-Einstellungen öffnen</string>
+    <string name="title_problem_volume">Weckerlautstärke ist auf null</string>
+    <string name="msg_problem_volume">Wecker und Timer wären lautlos.</string>
+    <string name="button_problem_volume">Lauter stellen</string>
+    <string name="msg_alarms_cant_ring">Wecker können nicht klingeln</string>
+    <string name="msg_alarms_may_not_ring">Wecker klingeln möglicherweise nicht</string>
+    <string name="title_reliability">Zuverlässigkeit der Wecker</string>
+    <string name="msg_reliability_ok">Alles in Ordnung</string>
+    <plurals name="msg_reliability_problems">
+        <item quantity="one">%d Problem kann verhindern, dass Wecker klingeln</item>
+        <item quantity="other">%d Probleme können verhindern, dass Wecker klingeln</item>
+    </plurals>
+    <plurals name="label_problem_count">
+        <item quantity="one">%d Problem</item>
+        <item quantity="other">%d Probleme</item>
+    </plurals>
+    <string name="label_check_notifications">Benachrichtigungen</string>
+    <string name="label_check_full_screen">Vollbildwecker</string>
+    <string name="label_check_dnd">Bitte nicht stören</string>
+    <string name="label_check_battery">Akkunutzung</string>
+    <string name="label_allowed">Erlaubt</string>
+    <string name="error_check_notifications">Aus. Wecker und Timer können nicht klingeln.</string>
+    <string name="error_check_full_screen">Aus. Auf einem gesperrten Telefon erscheinen Wecker nur als kleine Benachrichtigung.</string>
+    <string name="label_dnd_ok">Lässt Wecker durch</string>
+    <string name="error_check_dnd">Völlige Stille. Wecker sind lautlos.</string>
+    <string name="label_battery_ok">Nicht eingeschränkt</string>
+    <string name="error_check_battery">Eingeschränkt. Das Telefon kann die App beenden.</string>
+    <string name="msg_sound_gone">%1$s ist nicht mehr auf diesem Telefon. Stattdessen klingelt der Standardton (%2$s).</string>
+    <string name="msg_sound_gone_unnamed">%1$s ist nicht mehr auf diesem Telefon. Stattdessen klingelt der Standardton.</string>
+    <string name="msg_sound_gone_card"><![CDATA[<b>%s</b> ist nicht mehr auf diesem Telefon. Bis ein anderer Ton gewählt wird, klingelt der Standardton des Telefons.]]></string>
+    <string name="button_choose">Auswählen</string>
+
+    <!-- Widgets -->
+    <string name="widget_digital_name">Digitaluhr</string>
+    <string name="widget_digital_description">Uhrzeit, Datum und nächster Wecker</string>
+    <string name="widget_digital_round_name">Runde Digitaluhr</string>
+    <string name="widget_digital_round_description">Die Uhrzeit in einer Form, in den Farben des Systems</string>
+    <string name="widget_bare_digital_name">Digitaluhr ohne Hintergrund</string>
+    <string name="widget_bare_digital_description">Uhrzeit, Datum und Wecker auf dem Hintergrundbild</string>
+    <string name="widget_bare_small_name">Kleine Digitaluhr ohne Hintergrund</string>
+    <string name="widget_bare_small_description">Stunden über Minuten, auf dem Hintergrundbild</string>
+    <string name="widget_bare_analog_name">Analoguhr ohne Hintergrund</string>
+    <string name="widget_bare_analog_description">Nur die Zeiger auf dem Hintergrundbild</string>
+    <string name="label_see_through">Durchscheinender Hintergrund</string>
+    <string name="desc_see_through">Das Hintergrundbild scheint durch die Form</string>
+    <string name="widget_analog_name">Analoguhr</string>
+    <string name="widget_analog_description">Ein Zifferblatt in den Farben des Systems</string>
+    <string name="widget_bare_world_name">Weltuhr ohne Hintergrund</string>
+    <string name="widget_bare_world_description">Die Uhrzeit in den gewählten Städten, auf dem Hintergrundbild</string>
+    <string name="widget_timer_more">+%d weitere</string>
+    <string name="widget_world_tomorrow">%s, morgen</string>
+    <string name="widget_world_yesterday">%s, gestern</string>
+    <string name="widget_world_name">Weltuhr</string>
+    <string name="widget_world_description">Die Uhrzeit in den gewählten Städten</string>
+    <string name="widget_stopwatch_description">Starten, pausieren und Runden markieren auf dem Startbildschirm</string>
+    <string name="widget_stopwatch_lap">Runde %1$d: %2$s</string>
+    <string name="widget_preview_lap_1">Runde 1</string>
+    <string name="widget_preview_lap_2">Runde 2</string>
+    <string name="widget_preview_lap_3">Runde 3</string>
+    <string name="widget_timer_name">Timer</string>
+    <string name="widget_timer_description">Vorlagen vom Startbildschirm starten</string>
+    <string name="widget_world_empty">Städte in der App hinzufügen</string>
+    <string name="widget_alarm_may_not_ring">Wecker klingelt möglicherweise nicht (%s)</string>
+    <string name="widget_preview_city_1">Reykjavík</string>
+    <string name="widget_preview_city_2">New York</string>
+    <string name="widget_preview_city_3">Tokio</string>
+    <string name="widget_preview_preset_1">Tee</string>
+    <string name="widget_preview_preset_2">Nudeln</string>
+    <string name="widget_preview_preset_3">Eier</string>
+    <string name="widget_preview_preset_4">Nickerchen</string>
+</resources>

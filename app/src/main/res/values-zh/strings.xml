@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">时钟</string>
+
+    <!-- Common -->
+    <string name="button_cancel">取消</string>
+    <string name="button_close">关闭</string>
+    <string name="button_copy">复制</string>
+    <string name="button_next">下一步</string>
+    <string name="button_replace">替换</string>
+    <string name="button_restore">恢复</string>
+    <string name="button_save">保存</string>
+    <string name="button_show">显示</string>
+    <string name="button_undo">撤消</string>
+    <string name="content_description_back">返回</string>
+    <string name="content_description_settings">设置</string>
+    <string name="msg_copied">已复制</string>
+    <string name="msg_no_browser">没有可以打开此链接的应用</string>
+
+    <!-- Destinations -->
+    <string name="label_nav_alarms">闹钟</string>
+    <string name="label_nav_clock">时钟</string>
+    <string name="label_nav_timer">计时器</string>
+    <string name="label_nav_stopwatch">秒表</string>
+
+    <!-- Alarms -->
+    <string name="msg_empty_alarms">还没有闹钟</string>
+    <string name="button_add_alarm">添加闹钟</string>
+    <string name="title_alarm">闹钟</string>
+    <string name="label_rings_in">%s后响铃</string>
+    <string name="label_rings_in_less_than_minute">不到 1 分钟后响铃</string>
+    <plurals name="label_duration_days">
+        <item quantity="other">%d 天</item>
+    </plurals>
+    <string name="label_no_alarms_on">没有已开启的闹钟</string>
+    <string name="label_every_day">每天</string>
+    <string name="label_weekdays">工作日</string>
+    <string name="label_weekends">周末</string>
+    <string name="label_once">仅一次</string>
+    <string name="label_today">今天</string>
+    <string name="label_state_on">已开启</string>
+    <string name="label_state_off">已关闭</string>
+    <string name="msg_snoozed_until">贪睡至 %s</string>
+    <string name="msg_missed">错过：%s</string>
+    <string name="msg_skipping">将跳过：%s</string>
+    <string name="button_dismiss">关闭</string>
+    <string name="msg_alarm_deleted"><![CDATA[已删除闹钟 <b>%s</b>]]></string>
+    <string name="title_select_time">选择时间</string>
+    <string name="label_repeat">重复</string>
+    <string name="label_repeat_on">重复日期</string>
+    <string name="label_date">日期</string>
+    <string name="label_none">无</string>
+    <string name="label_skip_next">跳过下一次</string>
+    <string name="button_delete_alarm">删除闹钟</string>
+    <string name="content_description_next_alarm">下一个闹钟</string>
+
+    <!-- Ringing -->
+    <string name="button_snooze">贪睡</string>
+    <plurals name="label_minutes_count">
+        <item quantity="other">%d 分钟</item>
+    </plurals>
+    <string name="label_slide_to_stop">滑动即可停止</string>
+    <string name="content_description_stop_alarm">停止闹钟</string>
+    <string name="title_alarm_at">%s 的闹钟</string>
+    <string name="title_missed_alarm">错过的闹钟</string>
+    <string name="label_channel_ringing_alarms">正在响铃的闹钟</string>
+    <string name="label_channel_upcoming_alarms">即将响铃的闹钟</string>
+    <string name="label_channel_snoozed_alarms">贪睡中的闹钟</string>
+    <string name="label_channel_missed_alarms">错过的闹钟</string>
+
+    <!-- Clock -->
+    <string name="button_add_city">添加城市</string>
+    <string name="label_city_time">%s时间</string>
+    <string name="label_home_city">%s（家）</string>
+    <string name="label_same_time">时间相同</string>
+    <plurals name="label_hours_ahead">
+        <item quantity="other">快 %d 小时</item>
+    </plurals>
+    <plurals name="label_hours_behind">
+        <item quantity="other">慢 %d 小时</item>
+    </plurals>
+    <string name="label_hm_ahead">快 %1$d 小时 %2$d 分钟</string>
+    <string name="label_hm_behind">慢 %1$d 小时 %2$d 分钟</string>
+    <string name="label_min_ahead">快 %d 分钟</string>
+    <string name="label_min_behind">慢 %d 分钟</string>
+    <string name="label_tomorrow">明天</string>
+    <string name="label_yesterday">昨天</string>
+    <string name="msg_city_removed"><![CDATA[已移除 <b>%s</b>]]></string>
+    <string name="label_remove">移除</string>
+    <string name="label_move_up">上移</string>
+    <string name="label_move_down">下移</string>
+    <string name="label_move_to_top">移至顶部</string>
+    <string name="label_move_to_bottom">移至底部</string>
+
+    <!-- Clock: adding a city -->
+    <string name="hint_search_city">搜索城市</string>
+    <string name="content_description_clear_search">清除搜索内容</string>
+    <string name="label_added">已添加</string>
+    <string name="msg_no_city"><![CDATA[没有与 <b>%s</b> 匹配的城市]]></string>
+    <string name="msg_no_city_help">此应用只认识手机时区列表中的城市。可以试试同一时区内更大的城市，或者国家名称。</string>
+
+    <!-- Stopwatch -->
+    <string name="label_running">运行中</string>
+    <string name="label_paused">已暂停</string>
+    <string name="button_start">开始</string>
+    <string name="button_pause">暂停</string>
+    <string name="button_resume">继续</string>
+    <string name="button_reset">重置</string>
+    <string name="button_lap">计次</string>
+    <plurals name="label_laps">
+        <item quantity="other">%d 圈</item>
+    </plurals>
+    <string name="label_lap_n">第 %d 圈</string>
+    <string name="label_lap">圈</string>
+    <string name="label_total">总计</string>
+    <string name="label_fastest">最快</string>
+    <string name="label_slowest">最慢</string>
+    <string name="content_description_share_laps">分享计次</string>
+    <string name="msg_stopwatch_reset">已重置秒表</string>
+
+    <!-- Timer -->
+    <string name="label_timer_unnamed">计时器（%s）</string>
+    <plurals name="label_timers_running">
+        <item quantity="other">运行中：%d</item>
+    </plurals>
+    <plurals name="label_timers_paused">
+        <item quantity="other">已暂停：%d</item>
+    </plurals>
+    <plurals name="label_timers_ended">
+        <item quantity="other">已结束：%d</item>
+    </plurals>
+    <string name="label_timer_ended">已结束</string>
+    <string name="label_ends_at">%s 结束</string>
+    <string name="label_duration_h">%d 小时</string>
+    <string name="label_duration_min">%d 分钟</string>
+    <string name="label_duration_s">%d 秒</string>
+    <string name="content_description_backspace">删除最后一位数字</string>
+    <string name="label_clear">清除</string>
+    <string name="msg_enter_time_first">请先输入时间</string>
+    <string name="button_new_timer">新计时器</string>
+    <string name="button_stop">停止</string>
+    <string name="button_stop_all">全部停止</string>
+    <string name="button_add_minute">加 1 分钟</string>
+    <string name="button_delete">删除</string>
+    <string name="label_label">标签</string>
+    <string name="content_description_timer_label">标签：%s。修改</string>
+    <string name="button_delete_timer">删除计时器</string>
+    <string name="msg_timer_deleted"><![CDATA[已删除计时器 <b>%s</b>]]></string>
+    <string name="msg_timer_deleted_unnamed">已删除计时器（%s）</string>
+    <plurals name="title_timers_ended">
+        <item quantity="other">%d 个计时器已结束</item>
+    </plurals>
+    <string name="label_timer_of">计时器：%s</string>
+    <string name="label_channel_timers">计时器</string>
+    <string name="label_channel_ringing_timers">正在响铃的计时器</string>
+
+    <!-- Timer presets -->
+    <string name="button_add_preset">添加预设</string>
+    <string name="button_edit">修改</string>
+    <string name="title_timer_presets">计时器预设</string>
+    <string name="title_add_preset">新建预设</string>
+    <string name="title_edit_preset">修改预设</string>
+    <string name="label_name_optional">名称（可选）</string>
+    <string name="title_discard_changes">要舍弃更改吗？</string>
+    <string name="button_keep_editing">继续修改</string>
+    <string name="button_discard">舍弃</string>
+    <string name="msg_empty_presets">预设只需点按一次即可启动计时器。</string>
+    <string name="msg_preset_removed"><![CDATA[已移除 <b>%s</b>]]></string>
+    <string name="content_description_reorder">调整 %s 的顺序</string>
+
+    <!-- Sound -->
+    <string name="title_timer_sound">计时器提示音</string>
+    <string name="label_alarm_volume">闹钟音量</string>
+    <string name="desc_alarm_volume">手机的闹钟音量，适用于所有闹钟和计时器</string>
+    <string name="error_volume_zero">音量为零。闹钟和计时器将不会发出声音。</string>
+    <string name="label_phone_default">手机默认铃声</string>
+    <string name="label_phone_default_named">手机默认铃声（%s）</string>
+    <string name="label_silent">静音</string>
+    <string name="desc_silent">仅振动</string>
+    <string name="title_sounds_on_phone">此手机上的铃声</string>
+    <string name="label_playing">正在播放</string>
+
+    <!-- Settings -->
+    <string name="title_settings">设置</string>
+    <string name="title_settings_group_app">应用</string>
+    <string name="title_settings_group_data">数据</string>
+
+    <!-- Settings: alarms -->
+    <string name="label_alarms_summary">贪睡：%1$s，自动静音：%2$s</string>
+    <string name="label_value_never">从不</string>
+    <string name="title_ringing">响铃</string>
+    <string name="label_snooze_length">贪睡时长</string>
+    <string name="label_silence_after">多久后自动静音</string>
+    <string name="label_never">从不</string>
+    <string name="label_volume_buttons">响铃时的音量按钮</string>
+    <string name="label_nothing">无操作</string>
+    <string name="title_new_alarms">新闹钟</string>
+    <string name="title_before_alarm">闹钟响铃前</string>
+    <string name="label_upcoming_notification">即将响铃通知</string>
+    <string name="label_before">提前 %s</string>
+    <string name="title_alarm_sound">闹钟铃声</string>
+    <string name="title_new_alarm_sound">新闹钟的铃声</string>
+
+    <!-- Settings: timers -->
+    <string name="title_settings_group_alarms_timers">闹钟和计时器</string>
+    <string name="title_settings_timers">计时器</string>
+    <string name="label_sound_value">铃声：%s</string>
+    <string name="title_when_timer_ends">计时器结束时</string>
+    <string name="label_sound">铃声</string>
+    <string name="label_vibration">振动</string>
+    <string name="desc_vibration_locked">选择“静音”时始终开启</string>
+    <string name="label_gradual_volume">逐渐增大音量</string>
+    <string name="label_off">已关闭</string>
+    <string name="label_presets">预设</string>
+    <plurals name="label_preset_count">
+        <item quantity="other">%d 个预设</item>
+    </plurals>
+
+    <!-- Settings: clock -->
+    <string name="title_settings_group_clock">时钟</string>
+    <string name="title_settings_clock">时钟</string>
+    <string name="label_clock_summary">秒：%1$s，家：%2$s</string>
+    <string name="label_value_on">开启</string>
+    <string name="label_value_off">关闭</string>
+    <string name="label_show_seconds">显示秒</string>
+    <string name="desc_show_seconds">在“时钟”页面上</string>
+    <string name="title_traveling">旅行时</string>
+    <string name="label_home_clock">家乡时钟</string>
+    <string name="desc_home_clock">手机处于其他时区时显示家乡时间</string>
+    <string name="label_home_zone">家乡时区</string>
+    <string name="msg_formats_note">时间和日期格式、12 或 24 小时制以及每周第一天均遵循手机设置。</string>
+
+    <!-- Settings: language -->
+    <string name="title_settings_language">语言</string>
+    <string name="language_system_default">系统默认</string>
+
+    <!-- Settings: reset -->
+    <string name="title_settings_reset">重置</string>
+    <string name="desc_settings_reset_row">恢复默认设置</string>
+    <string name="desc_settings_reset">所有设置将恢复默认，应用将跟随系统语言。闹钟、城市和计时器预设保持不变。</string>
+    <string name="button_restore_defaults">恢复默认设置</string>
+    <string name="title_confirm_restore_defaults">要恢复默认设置吗？</string>
+    <string name="msg_confirm_restore_defaults">所有设置都将恢复默认，应用将跟随系统语言。闹钟、城市和计时器预设不会改变。</string>
+    <string name="msg_defaults_restored">已恢复默认设置</string>
+
+    <!-- Settings: backup and restore -->
+    <string name="title_backup_restore">备份和恢复</string>
+    <string name="msg_backup_intro">备份包含闹钟、城市、计时器预设和设置。</string>
+    <string name="label_create_backup">创建备份</string>
+    <string name="label_saving_backup">正在保存…</string>
+    <string name="label_last_backup">上次备份：%s</string>
+    <string name="label_no_backup">还没有备份</string>
+    <string name="label_restore_backup">从备份恢复</string>
+    <string name="desc_restore_backup">替换闹钟、城市、计时器预设和设置</string>
+    <string name="msg_backup_saved"><![CDATA[备份已保存为 <b>%s</b>]]></string>
+    <string name="error_backup_write"><![CDATA[无法写入 <b>%s</b>。]]></string>
+    <string name="title_restore_confirm">要替换闹钟、城市和设置吗？</string>
+    <string name="msg_restore_from"><![CDATA[<b>%1$s</b> – 于 %2$s 由版本 %3$s 创建。包含：]]></string>
+    <string name="msg_restore_settings">设置</string>
+    <string name="msg_restore_alarms">闹钟：%d</string>
+    <string name="msg_restore_cities">城市：%d</string>
+    <string name="msg_restore_presets">计时器预设：%d</string>
+    <string name="msg_restore_replaces">当前的闹钟、城市、计时器预设和设置将被替换。正在运行的计时器和秒表会继续运行。</string>
+    <string name="msg_restored">已恢复闹钟、城市、计时器预设和设置</string>
+    <string name="error_backup_not_ours"><![CDATA[<b>%s</b> 不是此应用的备份。]]></string>
+    <string name="error_backup_newer">此备份由更新版本的应用创建。请先更新应用再恢复。</string>
+    <string name="error_backup_unreadable"><![CDATA[无法读取 <b>%s</b>。]]></string>
+
+    <!-- First run -->
+    <string name="title_welcome_wizard">欢迎使用时钟</string>
+    <string name="msg_welcome">闹钟、世界时钟、计时器和秒表。此应用从不联网，也不知道手机的位置。</string>
+    <string name="label_welcome_question">你想做什么？</string>
+    <string name="label_welcome_start">从头开始</string>
+    <string name="desc_welcome_start">设置第一个闹钟</string>
+    <string name="label_welcome_restore">恢复备份</string>
+    <string name="desc_welcome_restore">找回闹钟、城市、计时器预设和设置</string>
+    <string name="label_backup_brings_back">请选择在此应用中创建的备份。将恢复：</string>
+    <string name="desc_backup_item_alarms">包括日期、标签和铃声</string>
+    <string name="label_backup_item_cities">城市</string>
+    <string name="desc_backup_item_cities">按设定的顺序</string>
+    <string name="label_backup_item_presets">计时器预设</string>
+    <string name="desc_backup_item_presets">按设定的顺序</string>
+    <string name="label_backup_item_settings">设置</string>
+    <string name="desc_backup_item_settings">“设置”中除语言外的所有选项</string>
+    <string name="label_backup_unnamed_file">未命名</string>
+    <string name="label_backup_file_summary">闹钟：%1$d，城市：%2$d（%3$s）</string>
+    <string name="button_backup_choose_file">选择备份文件</string>
+    <string name="button_backup_choose_another">选择其他文件</string>
+    <string name="button_backup_change">更改</string>
+    <string name="error_backup_unreadable_title">无法读取文件</string>
+    <string name="error_backup_unreadable_body">无法打开 %1$s。请选择其他文件。</string>
+    <string name="error_backup_not_ours_title">不是此应用的备份</string>
+    <string name="error_backup_not_ours_body">%1$s 不含此应用的数据。请选择在“设置”中创建的备份。</string>
+    <string name="error_backup_newer_title">无法恢复此备份</string>
+    <string name="error_backup_newer_body">%1$s 来自更新版本的应用。请更新应用或选择其他文件。</string>
+
+    <!-- Settings: about -->
+    <string name="title_settings_about">关于</string>
+    <string name="label_version_value">版本 %s</string>
+    <string name="title_about_license">许可</string>
+    <string name="msg_license_english_only">仅英文原文具有法律约束力。</string>
+    <string name="title_about_source">源代码</string>
+    <string name="label_licenses">开源许可</string>
+    <string name="desc_licenses">此应用使用的开源组件</string>
+    <string name="msg_about_privacy">此应用无法访问互联网，不知道手机的位置，也看不到文件。</string>
+    <string name="whats_new_title">新功能</string>
+    <string name="whats_new_badge">新</string>
+    <plurals name="whats_new_row_supporting">
+        <item quantity="other">版本 %1$s，%2$d 项更改</item>
+    </plurals>
+    <string name="whats_new_updated_snackbar">已更新到版本 %1$s</string>
+
+    <!-- Reliability -->
+    <string name="title_problem_notifications">通知已关闭</string>
+    <string name="msg_problem_notifications">没有通知，闹钟就无法响铃或显示。</string>
+    <string name="msg_problem_notifications_timer">没有通知，此应用就无法在计时器结束时提醒。</string>
+    <string name="button_problem_notifications">允许通知</string>
+    <string name="title_problem_full_screen">全屏闹钟已关闭</string>
+    <string name="msg_problem_full_screen">手机锁定时，闹钟只会显示为一条小通知。</string>
+    <string name="msg_problem_full_screen_timer">手机锁定时，计时器结束只会显示为一条小通知。</string>
+    <string name="button_problem_full_screen">允许全屏显示</string>
+    <string name="title_problem_dnd">勿扰模式会让闹钟静音</string>
+    <string name="msg_problem_dnd">“完全静音”已开启，闹钟和计时器不会发出声音。</string>
+    <string name="button_problem_dnd">打开勿扰模式</string>
+    <string name="title_problem_battery">电池使用受限</string>
+    <string name="msg_problem_battery">手机可能会在闹钟响铃前停止此应用。</string>
+    <string name="msg_problem_battery_timer">手机可能会在计时器结束前停止此应用。</string>
+    <string name="button_problem_battery">打开应用设置</string>
+    <string name="title_problem_volume">闹钟音量为零</string>
+    <string name="msg_problem_volume">闹钟和计时器将不会发出声音。</string>
+    <string name="button_problem_volume">调高音量</string>
+    <string name="msg_alarms_cant_ring">闹钟无法响铃</string>
+    <string name="msg_alarms_may_not_ring">闹钟可能不会响铃</string>
+    <string name="title_reliability">闹钟可靠性</string>
+    <string name="msg_reliability_ok">一切正常</string>
+    <plurals name="msg_reliability_problems">
+        <item quantity="other">%d 个问题可能导致闹钟无法响铃</item>
+    </plurals>
+    <plurals name="label_problem_count">
+        <item quantity="other">%d 个问题</item>
+    </plurals>
+    <string name="label_check_notifications">通知</string>
+    <string name="label_check_full_screen">全屏闹钟</string>
+    <string name="label_check_dnd">勿扰模式</string>
+    <string name="label_check_battery">电池使用</string>
+    <string name="label_allowed">已允许</string>
+    <string name="error_check_notifications">已关闭。闹钟和计时器无法响铃。</string>
+    <string name="error_check_full_screen">已关闭。手机锁定时，闹钟只会显示为一条小通知。</string>
+    <string name="label_dnd_ok">允许闹钟</string>
+    <string name="error_check_dnd">完全静音。闹钟不会发出声音。</string>
+    <string name="label_battery_ok">不受限制</string>
+    <string name="error_check_battery">受限。手机可能会停止此应用。</string>
+    <string name="msg_sound_gone">此手机上已没有 %1$s，将改用默认铃声（%2$s）。</string>
+    <string name="msg_sound_gone_unnamed">此手机上已没有 %1$s，将改用默认铃声。</string>
+    <string name="msg_sound_gone_card"><![CDATA[此手机上已没有 <b>%s</b>。在选择其他铃声之前，将使用手机的默认铃声。]]></string>
+    <string name="button_choose">选择</string>
+
+    <!-- Widgets -->
+    <string name="widget_digital_name">数字时钟</string>
+    <string name="widget_digital_description">时间、日期和下一个闹钟</string>
+    <string name="widget_digital_round_name">圆形数字时钟</string>
+    <string name="widget_digital_round_description">在形状中显示时间，使用系统颜色</string>
+    <string name="widget_bare_digital_name">数字时钟（无背景）</string>
+    <string name="widget_bare_digital_description">在壁纸上显示时间、日期和闹钟</string>
+    <string name="widget_bare_small_name">小号数字时钟（无背景）</string>
+    <string name="widget_bare_small_description">小时在上、分钟在下，显示在壁纸上</string>
+    <string name="widget_bare_analog_name">指针时钟（无背景）</string>
+    <string name="widget_bare_analog_description">壁纸上只显示指针</string>
+    <string name="label_see_through">半透明背景</string>
+    <string name="desc_see_through">透过形状可以看到壁纸</string>
+    <string name="widget_analog_name">指针时钟</string>
+    <string name="widget_analog_description">使用系统颜色的表盘</string>
+    <string name="widget_bare_world_name">世界时钟（无背景）</string>
+    <string name="widget_bare_world_description">在壁纸上显示所选城市的时间</string>
+    <string name="widget_timer_more">还有 %d 个</string>
+    <string name="widget_world_tomorrow">%s，明天</string>
+    <string name="widget_world_yesterday">%s，昨天</string>
+    <string name="widget_world_name">世界时钟</string>
+    <string name="widget_world_description">所选城市的时间</string>
+    <string name="widget_stopwatch_description">在主屏幕上开始、暂停和计次</string>
+    <string name="widget_stopwatch_lap">第 %1$d 圈：%2$s</string>
+    <string name="widget_preview_lap_1">第 1 圈</string>
+    <string name="widget_preview_lap_2">第 2 圈</string>
+    <string name="widget_preview_lap_3">第 3 圈</string>
+    <string name="widget_timer_name">计时器</string>
+    <string name="widget_timer_description">在主屏幕上启动预设</string>
+    <string name="widget_world_empty">请在应用中添加城市</string>
+    <string name="widget_alarm_may_not_ring">闹钟可能不会响铃（%s）</string>
+    <string name="widget_preview_city_1">雷克雅未克</string>
+    <string name="widget_preview_city_2">纽约</string>
+    <string name="widget_preview_city_3">东京</string>
+    <string name="widget_preview_preset_1">茶</string>
+    <string name="widget_preview_preset_2">意面</string>
+    <string name="widget_preview_preset_3">鸡蛋</string>
+    <string name="widget_preview_preset_4">小睡</string>
+</resources>

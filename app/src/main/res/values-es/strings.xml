@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Reloj</string>
+
+    <!-- Common -->
+    <string name="button_cancel">Cancelar</string>
+    <string name="button_close">Cerrar</string>
+    <string name="button_copy">Copiar</string>
+    <string name="button_next">Siguiente</string>
+    <string name="button_replace">Sustituir</string>
+    <string name="button_restore">Restaurar</string>
+    <string name="button_save">Guardar</string>
+    <string name="button_show">Mostrar</string>
+    <string name="button_undo">Deshacer</string>
+    <string name="content_description_back">Atrás</string>
+    <string name="content_description_settings">Ajustes</string>
+    <string name="msg_copied">Copiado</string>
+    <string name="msg_no_browser">No hay ninguna app para abrir el enlace</string>
+
+    <!-- Destinations -->
+    <string name="label_nav_alarms">Alarmas</string>
+    <string name="label_nav_clock">Reloj</string>
+    <string name="label_nav_timer">Temporizador</string>
+    <string name="label_nav_stopwatch">Cronómetro</string>
+
+    <!-- Alarms -->
+    <string name="msg_empty_alarms">Aún no hay alarmas</string>
+    <string name="button_add_alarm">Añadir alarma</string>
+    <string name="title_alarm">Alarma</string>
+    <string name="label_rings_in">Sonará dentro de %s</string>
+    <string name="label_rings_in_less_than_minute">Sonará en menos de un minuto</string>
+    <plurals name="label_duration_days">
+        <item quantity="one">%d día</item>
+        <item quantity="many">%d días</item>
+        <item quantity="other">%d días</item>
+    </plurals>
+    <string name="label_no_alarms_on">Ninguna alarma activada</string>
+    <string name="label_every_day">Todos los días</string>
+    <string name="label_weekdays">Entre semana</string>
+    <string name="label_weekends">Fines de semana</string>
+    <string name="label_once">Una vez</string>
+    <string name="label_today">Hoy</string>
+    <string name="label_state_on">Activada</string>
+    <string name="label_state_off">Desactivada</string>
+    <string name="msg_snoozed_until">Pospuesta hasta las %s</string>
+    <string name="msg_missed">Perdida: %s</string>
+    <string name="msg_skipping">Se omitirá: %s</string>
+    <string name="button_dismiss">Descartar</string>
+    <string name="msg_alarm_deleted"><![CDATA[Alarma <b>%s</b> eliminada]]></string>
+    <string name="title_select_time">Seleccionar hora</string>
+    <string name="label_repeat">Repetir</string>
+    <string name="label_repeat_on">Repetir los</string>
+    <string name="label_date">Fecha</string>
+    <string name="label_none">Ninguno</string>
+    <string name="label_skip_next">Omitir la próxima</string>
+    <string name="button_delete_alarm">Eliminar alarma</string>
+    <string name="content_description_next_alarm">Próxima alarma</string>
+
+    <!-- Ringing -->
+    <string name="button_snooze">Posponer</string>
+    <plurals name="label_minutes_count">
+        <item quantity="one">%d minuto</item>
+        <item quantity="many">%d minutos</item>
+        <item quantity="other">%d minutos</item>
+    </plurals>
+    <string name="label_slide_to_stop">Desliza para detener</string>
+    <string name="content_description_stop_alarm">Detener alarma</string>
+    <string name="title_alarm_at">Alarma a las %s</string>
+    <string name="title_missed_alarm">Alarma perdida</string>
+    <string name="label_channel_ringing_alarms">Alarmas sonando</string>
+    <string name="label_channel_upcoming_alarms">Próximas alarmas</string>
+    <string name="label_channel_snoozed_alarms">Alarmas pospuestas</string>
+    <string name="label_channel_missed_alarms">Alarmas perdidas</string>
+
+    <!-- Clock -->
+    <string name="button_add_city">Añadir ciudad</string>
+    <string name="label_city_time">Hora: %s</string>
+    <string name="label_home_city">%s (casa)</string>
+    <string name="label_same_time">Misma hora</string>
+    <plurals name="label_hours_ahead">
+        <item quantity="one">%d hora más</item>
+        <item quantity="many">%d horas más</item>
+        <item quantity="other">%d horas más</item>
+    </plurals>
+    <plurals name="label_hours_behind">
+        <item quantity="one">%d hora menos</item>
+        <item quantity="many">%d horas menos</item>
+        <item quantity="other">%d horas menos</item>
+    </plurals>
+    <string name="label_hm_ahead">%1$d h %2$d min más</string>
+    <string name="label_hm_behind">%1$d h %2$d min menos</string>
+    <string name="label_min_ahead">%d min más</string>
+    <string name="label_min_behind">%d min menos</string>
+    <string name="label_tomorrow">Mañana</string>
+    <string name="label_yesterday">Ayer</string>
+    <string name="msg_city_removed"><![CDATA[<b>%s</b> quitada]]></string>
+    <string name="label_remove">Quitar</string>
+    <string name="label_move_up">Subir</string>
+    <string name="label_move_down">Bajar</string>
+    <string name="label_move_to_top">Mover al principio</string>
+    <string name="label_move_to_bottom">Mover al final</string>
+
+    <!-- Clock: adding a city -->
+    <string name="hint_search_city">Buscar una ciudad</string>
+    <string name="content_description_clear_search">Borrar búsqueda</string>
+    <string name="label_added">Añadida</string>
+    <string name="msg_no_city"><![CDATA[Ninguna ciudad coincide con <b>%s</b>]]></string>
+    <string name="msg_no_city_help">La app conoce las ciudades de la lista de zonas horarias del teléfono. Prueba con una ciudad más grande de la misma zona horaria o con el país.</string>
+
+    <!-- Stopwatch -->
+    <string name="label_running">En marcha</string>
+    <string name="label_paused">En pausa</string>
+    <string name="button_start">Iniciar</string>
+    <string name="button_pause">Pausar</string>
+    <string name="button_resume">Reanudar</string>
+    <string name="button_reset">Restablecer</string>
+    <string name="button_lap">Vuelta</string>
+    <plurals name="label_laps">
+        <item quantity="one">%d vuelta</item>
+        <item quantity="many">%d vueltas</item>
+        <item quantity="other">%d vueltas</item>
+    </plurals>
+    <string name="label_lap_n">Vuelta %d</string>
+    <string name="label_lap">Vuelta</string>
+    <string name="label_total">Total</string>
+    <string name="label_fastest">Más rápida</string>
+    <string name="label_slowest">Más lenta</string>
+    <string name="content_description_share_laps">Compartir vueltas</string>
+    <string name="msg_stopwatch_reset">Cronómetro restablecido</string>
+
+    <!-- Timer -->
+    <string name="label_timer_unnamed">Temporizador (%s)</string>
+    <plurals name="label_timers_running">
+        <item quantity="one">%d en marcha</item>
+        <item quantity="many">%d en marcha</item>
+        <item quantity="other">%d en marcha</item>
+    </plurals>
+    <plurals name="label_timers_paused">
+        <item quantity="one">%d en pausa</item>
+        <item quantity="many">%d en pausa</item>
+        <item quantity="other">%d en pausa</item>
+    </plurals>
+    <plurals name="label_timers_ended">
+        <item quantity="one">%d finalizado</item>
+        <item quantity="many">%d finalizados</item>
+        <item quantity="other">%d finalizados</item>
+    </plurals>
+    <string name="label_timer_ended">Finalizado</string>
+    <string name="label_ends_at">Termina a las %s</string>
+    <string name="label_duration_h">%d h</string>
+    <string name="label_duration_min">%d min</string>
+    <string name="label_duration_s">%d s</string>
+    <string name="content_description_backspace">Borrar el último dígito</string>
+    <string name="label_clear">Borrar</string>
+    <string name="msg_enter_time_first">Introduce primero un tiempo</string>
+    <string name="button_new_timer">Nuevo temporizador</string>
+    <string name="button_stop">Detener</string>
+    <string name="button_stop_all">Detener todos</string>
+    <string name="button_add_minute">Añadir 1 minuto</string>
+    <string name="button_delete">Eliminar</string>
+    <string name="label_label">Etiqueta</string>
+    <string name="content_description_timer_label">Etiqueta: %s. Editar</string>
+    <string name="button_delete_timer">Eliminar temporizador</string>
+    <string name="msg_timer_deleted"><![CDATA[Temporizador <b>%s</b> eliminado]]></string>
+    <string name="msg_timer_deleted_unnamed">Temporizador (%s) eliminado</string>
+    <plurals name="title_timers_ended">
+        <item quantity="one">%d temporizador finalizado</item>
+        <item quantity="many">%d temporizadores finalizados</item>
+        <item quantity="other">%d temporizadores finalizados</item>
+    </plurals>
+    <string name="label_timer_of">Temporizador: %s</string>
+    <string name="label_channel_timers">Temporizadores</string>
+    <string name="label_channel_ringing_timers">Temporizadores sonando</string>
+
+    <!-- Timer presets -->
+    <string name="button_add_preset">Añadir plantilla</string>
+    <string name="button_edit">Editar</string>
+    <string name="title_timer_presets">Plantillas de temporizador</string>
+    <string name="title_add_preset">Nueva plantilla</string>
+    <string name="title_edit_preset">Editar plantilla</string>
+    <string name="label_name_optional">Nombre (opcional)</string>
+    <string name="title_discard_changes">¿Descartar los cambios?</string>
+    <string name="button_keep_editing">Seguir editando</string>
+    <string name="button_discard">Descartar</string>
+    <string name="msg_empty_presets">Las plantillas inician un temporizador con un toque.</string>
+    <string name="msg_preset_removed"><![CDATA[<b>%s</b> quitada]]></string>
+    <string name="content_description_reorder">Reordenar %s</string>
+
+    <!-- Sound -->
+    <string name="title_timer_sound">Sonido del temporizador</string>
+    <string name="label_alarm_volume">Volumen de alarma</string>
+    <string name="desc_alarm_volume">El volumen de alarma del teléfono, para todas las alarmas y temporizadores</string>
+    <string name="error_volume_zero">Está a cero. Las alarmas y los temporizadores no sonarían.</string>
+    <string name="label_phone_default">Predeterminado del teléfono</string>
+    <string name="label_phone_default_named">Predeterminado del teléfono (%s)</string>
+    <string name="label_silent">Silencio</string>
+    <string name="desc_silent">Solo vibración</string>
+    <string name="title_sounds_on_phone">Sonidos de este teléfono</string>
+    <string name="label_playing">Reproduciendo</string>
+
+    <!-- Settings -->
+    <string name="title_settings">Ajustes</string>
+    <string name="title_settings_group_app">Aplicación</string>
+    <string name="title_settings_group_data">Datos</string>
+
+    <!-- Settings: alarms -->
+    <string name="label_alarms_summary">Posponer: %1$s; silenciar tras: %2$s</string>
+    <string name="label_value_never">nunca</string>
+    <string name="title_ringing">Al sonar</string>
+    <string name="label_snooze_length">Tiempo para posponer</string>
+    <string name="label_silence_after">Silenciar tras</string>
+    <string name="label_never">Nunca</string>
+    <string name="label_volume_buttons">Botones de volumen al sonar</string>
+    <string name="label_nothing">Nada</string>
+    <string name="title_new_alarms">Alarmas nuevas</string>
+    <string name="title_before_alarm">Antes de una alarma</string>
+    <string name="label_upcoming_notification">Notificación de próxima alarma</string>
+    <string name="label_before">%s antes</string>
+    <string name="title_alarm_sound">Sonido de alarma</string>
+    <string name="title_new_alarm_sound">Sonido de las alarmas nuevas</string>
+
+    <!-- Settings: timers -->
+    <string name="title_settings_group_alarms_timers">Alarmas y temporizadores</string>
+    <string name="title_settings_timers">Temporizadores</string>
+    <string name="label_sound_value">Sonido: %s</string>
+    <string name="title_when_timer_ends">Cuando termina un temporizador</string>
+    <string name="label_sound">Sonido</string>
+    <string name="label_vibration">Vibración</string>
+    <string name="desc_vibration_locked">Siempre activada con el sonido «Silencio»</string>
+    <string name="label_gradual_volume">Aumentar el volumen poco a poco</string>
+    <string name="label_off">Desactivado</string>
+    <string name="label_presets">Plantillas</string>
+    <plurals name="label_preset_count">
+        <item quantity="one">%d plantilla</item>
+        <item quantity="many">%d plantillas</item>
+        <item quantity="other">%d plantillas</item>
+    </plurals>
+
+    <!-- Settings: clock -->
+    <string name="title_settings_group_clock">Reloj</string>
+    <string name="title_settings_clock">Reloj</string>
+    <string name="label_clock_summary">Segundos: %1$s; casa: %2$s</string>
+    <string name="label_value_on">activados</string>
+    <string name="label_value_off">desactivados</string>
+    <string name="label_show_seconds">Mostrar segundos</string>
+    <string name="desc_show_seconds">En la página Reloj</string>
+    <string name="title_traveling">De viaje</string>
+    <string name="label_home_clock">Reloj de casa</string>
+    <string name="desc_home_clock">Muestra la hora de casa cuando el teléfono está en otra zona horaria</string>
+    <string name="label_home_zone">Zona horaria de casa</string>
+    <string name="msg_formats_note">Los formatos de hora y fecha, el formato de 12 o 24 horas y el primer día de la semana siguen los ajustes del teléfono.</string>
+
+    <!-- Settings: language -->
+    <string name="title_settings_language">Idioma</string>
+    <string name="language_system_default">Predeterminado del sistema</string>
+
+    <!-- Settings: reset -->
+    <string name="title_settings_reset">Restablecer</string>
+    <string name="desc_settings_reset_row">Restaurar los ajustes predeterminados</string>
+    <string name="desc_settings_reset">Todos los ajustes vuelven a sus valores predeterminados y la app usa el idioma del sistema. Las alarmas, las ciudades y las plantillas de temporizador se mantienen.</string>
+    <string name="button_restore_defaults">Restaurar valores predeterminados</string>
+    <string name="title_confirm_restore_defaults">¿Restaurar los valores predeterminados?</string>
+    <string name="msg_confirm_restore_defaults">Todos los ajustes volverán a sus valores predeterminados y la app usará el idioma del sistema. Las alarmas, las ciudades y las plantillas de temporizador no cambiarán.</string>
+    <string name="msg_defaults_restored">Valores predeterminados restaurados</string>
+
+    <!-- Settings: backup and restore -->
+    <string name="title_backup_restore">Copia de seguridad y restauración</string>
+    <string name="msg_backup_intro">Una copia de seguridad incluye las alarmas, las ciudades, las plantillas de temporizador y los ajustes.</string>
+    <string name="label_create_backup">Crear copia de seguridad</string>
+    <string name="label_saving_backup">Guardando…</string>
+    <string name="label_last_backup">Última copia: %s</string>
+    <string name="label_no_backup">Aún no hay ninguna copia</string>
+    <string name="label_restore_backup">Restaurar desde una copia</string>
+    <string name="desc_restore_backup">Sustituye las alarmas, las ciudades, las plantillas de temporizador y los ajustes</string>
+    <string name="msg_backup_saved"><![CDATA[Copia guardada como <b>%s</b>]]></string>
+    <string name="error_backup_write"><![CDATA[No se ha podido escribir <b>%s</b>.]]></string>
+    <string name="title_restore_confirm">¿Sustituir las alarmas, las ciudades y los ajustes?</string>
+    <string name="msg_restore_from"><![CDATA[<b>%1$s</b> – creada el %2$s con la versión %3$s. Contiene:]]></string>
+    <string name="msg_restore_settings">los ajustes</string>
+    <string name="msg_restore_alarms">alarmas: %d</string>
+    <string name="msg_restore_cities">ciudades: %d</string>
+    <string name="msg_restore_presets">plantillas de temporizador: %d</string>
+    <string name="msg_restore_replaces">Se sustituirán las alarmas, las ciudades, las plantillas de temporizador y los ajustes actuales. Los temporizadores en marcha y el cronómetro siguen funcionando.</string>
+    <string name="msg_restored">Alarmas, ciudades, plantillas de temporizador y ajustes restaurados</string>
+    <string name="error_backup_not_ours"><![CDATA[<b>%s</b> no es una copia de seguridad de esta app.]]></string>
+    <string name="error_backup_newer">Esta copia se creó con una versión más reciente de la app. Actualiza la app para restaurarla.</string>
+    <string name="error_backup_unreadable"><![CDATA[No se ha podido leer <b>%s</b>.]]></string>
+
+    <!-- First run -->
+    <string name="title_welcome_wizard">Te damos la bienvenida a Reloj</string>
+    <string name="msg_welcome">Alarmas, reloj mundial, temporizadores y cronómetro. La app nunca se conecta a Internet y no sabe dónde está el teléfono.</string>
+    <string name="label_welcome_question">¿Qué quieres hacer?</string>
+    <string name="label_welcome_start">Empezar de cero</string>
+    <string name="desc_welcome_start">Pon la primera alarma</string>
+    <string name="label_welcome_restore">Restaurar una copia de seguridad</string>
+    <string name="desc_welcome_restore">Recupera las alarmas, las ciudades, las plantillas de temporizador y los ajustes</string>
+    <string name="label_backup_brings_back">Elige una copia creada en esta app. Recupera:</string>
+    <string name="desc_backup_item_alarms">Con sus días, etiquetas y sonidos</string>
+    <string name="label_backup_item_cities">Ciudades</string>
+    <string name="desc_backup_item_cities">En el orden elegido</string>
+    <string name="label_backup_item_presets">Plantillas de temporizador</string>
+    <string name="desc_backup_item_presets">En el orden elegido</string>
+    <string name="label_backup_item_settings">Ajustes</string>
+    <string name="desc_backup_item_settings">Todo lo configurado en Ajustes, excepto el idioma</string>
+    <string name="label_backup_unnamed_file">sin nombre</string>
+    <string name="label_backup_file_summary">Alarmas: %1$d; ciudades: %2$d (%3$s)</string>
+    <string name="button_backup_choose_file">Elegir archivo de copia</string>
+    <string name="button_backup_choose_another">Elegir otro archivo</string>
+    <string name="button_backup_change">Cambiar</string>
+    <string name="error_backup_unreadable_title">No se puede leer el archivo</string>
+    <string name="error_backup_unreadable_body">No se ha podido abrir %1$s. Elige otro.</string>
+    <string name="error_backup_not_ours_title">No es una copia de seguridad de esta app</string>
+    <string name="error_backup_not_ours_body">%1$s no contiene datos de esta app. Elige una copia creada en Ajustes.</string>
+    <string name="error_backup_newer_title">Esta copia no se puede restaurar</string>
+    <string name="error_backup_newer_body">%1$s procede de una versión más reciente de la app. Actualiza la app o elige otro archivo.</string>
+
+    <!-- Settings: about -->
+    <string name="title_settings_about">Información</string>
+    <string name="label_version_value">Versión %s</string>
+    <string name="title_about_license">Licencia</string>
+    <string name="msg_license_english_only">Solo el texto original en inglés es jurídicamente vinculante.</string>
+    <string name="title_about_source">Código fuente</string>
+    <string name="label_licenses">Licencias de código abierto</string>
+    <string name="desc_licenses">Componentes de código abierto que usa la app</string>
+    <string name="msg_about_privacy">La app no tiene acceso a Internet, no sabe dónde está el teléfono y no puede ver los archivos.</string>
+    <string name="whats_new_title">Novedades</string>
+    <string name="whats_new_badge">Nuevo</string>
+    <plurals name="whats_new_row_supporting">
+        <item quantity="one">Versión %1$s, %2$d cambio</item>
+        <item quantity="many">Versión %1$s, %2$d cambios</item>
+        <item quantity="other">Versión %1$s, %2$d cambios</item>
+    </plurals>
+    <string name="whats_new_updated_snackbar">Actualizada a la versión %1$s</string>
+
+    <!-- Reliability -->
+    <string name="title_problem_notifications">Las notificaciones están desactivadas</string>
+    <string name="msg_problem_notifications">Sin ellas, las alarmas no pueden sonar ni mostrarse.</string>
+    <string name="msg_problem_notifications_timer">Sin ellas, la app no puede avisar cuando termina un temporizador.</string>
+    <string name="button_problem_notifications">Permitir notificaciones</string>
+    <string name="title_problem_full_screen">Las alarmas a pantalla completa están desactivadas</string>
+    <string name="msg_problem_full_screen">Con el teléfono bloqueado, una alarma solo aparecería como una pequeña notificación.</string>
+    <string name="msg_problem_full_screen_timer">Con el teléfono bloqueado, un temporizador finalizado solo aparecería como una pequeña notificación.</string>
+    <string name="button_problem_full_screen">Permitir pantalla completa</string>
+    <string name="title_problem_dnd">No molestar silencia las alarmas</string>
+    <string name="msg_problem_dnd">El silencio total está activado, así que las alarmas y los temporizadores no sonarán.</string>
+    <string name="button_problem_dnd">Abrir No molestar</string>
+    <string name="title_problem_battery">El uso de batería está restringido</string>
+    <string name="msg_problem_battery">El teléfono podría detener la app antes de que suene una alarma.</string>
+    <string name="msg_problem_battery_timer">El teléfono podría detener la app antes de que termine un temporizador.</string>
+    <string name="button_problem_battery">Abrir ajustes de la app</string>
+    <string name="title_problem_volume">El volumen de alarma está a cero</string>
+    <string name="msg_problem_volume">Las alarmas y los temporizadores no sonarían.</string>
+    <string name="button_problem_volume">Subir volumen</string>
+    <string name="msg_alarms_cant_ring">Las alarmas no pueden sonar</string>
+    <string name="msg_alarms_may_not_ring">Puede que las alarmas no suenen</string>
+    <string name="title_reliability">Fiabilidad de las alarmas</string>
+    <string name="msg_reliability_ok">Todo está en orden</string>
+    <plurals name="msg_reliability_problems">
+        <item quantity="one">%d problema puede impedir que suenen las alarmas</item>
+        <item quantity="many">%d problemas pueden impedir que suenen las alarmas</item>
+        <item quantity="other">%d problemas pueden impedir que suenen las alarmas</item>
+    </plurals>
+    <plurals name="label_problem_count">
+        <item quantity="one">%d problema</item>
+        <item quantity="many">%d problemas</item>
+        <item quantity="other">%d problemas</item>
+    </plurals>
+    <string name="label_check_notifications">Notificaciones</string>
+    <string name="label_check_full_screen">Alarmas a pantalla completa</string>
+    <string name="label_check_dnd">No molestar</string>
+    <string name="label_check_battery">Uso de batería</string>
+    <string name="label_allowed">Permitidas</string>
+    <string name="error_check_notifications">Desactivadas. Las alarmas y los temporizadores no pueden sonar.</string>
+    <string name="error_check_full_screen">Desactivadas. Con el teléfono bloqueado, las alarmas solo aparecen como una pequeña notificación.</string>
+    <string name="label_dnd_ok">Deja pasar las alarmas</string>
+    <string name="error_check_dnd">Silencio total. Las alarmas no suenan.</string>
+    <string name="label_battery_ok">Sin restricciones</string>
+    <string name="error_check_battery">Restringido. El teléfono podría detener la app.</string>
+    <string name="msg_sound_gone">%1$s ya no está en este teléfono. Sonará el predeterminado (%2$s).</string>
+    <string name="msg_sound_gone_unnamed">%1$s ya no está en este teléfono. Sonará el predeterminado.</string>
+    <string name="msg_sound_gone_card"><![CDATA[<b>%s</b> ya no está en este teléfono. Hasta que se elija otro sonido, suena el predeterminado del teléfono.]]></string>
+    <string name="button_choose">Elegir</string>
+
+    <!-- Widgets -->
+    <string name="widget_digital_name">Reloj digital</string>
+    <string name="widget_digital_description">Hora, fecha y próxima alarma</string>
+    <string name="widget_digital_round_name">Reloj digital redondo</string>
+    <string name="widget_digital_round_description">La hora en una forma, con los colores del sistema</string>
+    <string name="widget_bare_digital_name">Reloj digital sin fondo</string>
+    <string name="widget_bare_digital_description">La hora, la fecha y la alarma sobre el fondo de pantalla</string>
+    <string name="widget_bare_small_name">Reloj digital pequeño sin fondo</string>
+    <string name="widget_bare_small_description">Las horas sobre los minutos, en el fondo de pantalla</string>
+    <string name="widget_bare_analog_name">Reloj analógico sin fondo</string>
+    <string name="widget_bare_analog_description">Solo las agujas sobre el fondo de pantalla</string>
+    <string name="label_see_through">Fondo translúcido</string>
+    <string name="desc_see_through">El fondo de pantalla se ve a través de la forma</string>
+    <string name="widget_analog_name">Reloj analógico</string>
+    <string name="widget_analog_description">Una esfera con los colores del sistema</string>
+    <string name="widget_bare_world_name">Reloj mundial sin fondo</string>
+    <string name="widget_bare_world_description">La hora en las ciudades elegidas, sobre el fondo de pantalla</string>
+    <string name="widget_timer_more">+%d más</string>
+    <string name="widget_world_tomorrow">%s, mañana</string>
+    <string name="widget_world_yesterday">%s, ayer</string>
+    <string name="widget_world_name">Reloj mundial</string>
+    <string name="widget_world_description">La hora en las ciudades elegidas</string>
+    <string name="widget_stopwatch_description">Inicia, pausa y marca vueltas desde la pantalla de inicio</string>
+    <string name="widget_stopwatch_lap">Vuelta %1$d: %2$s</string>
+    <string name="widget_preview_lap_1">Vuelta 1</string>
+    <string name="widget_preview_lap_2">Vuelta 2</string>
+    <string name="widget_preview_lap_3">Vuelta 3</string>
+    <string name="widget_timer_name">Temporizador</string>
+    <string name="widget_timer_description">Inicia las plantillas desde la pantalla de inicio</string>
+    <string name="widget_world_empty">Añade ciudades en la app</string>
+    <string name="widget_alarm_may_not_ring">Puede que la alarma no suene (%s)</string>
+    <string name="widget_preview_city_1">Reikiavik</string>
+    <string name="widget_preview_city_2">Nueva York</string>
+    <string name="widget_preview_city_3">Tokio</string>
+    <string name="widget_preview_preset_1">Té</string>
+    <string name="widget_preview_preset_2">Pasta</string>
+    <string name="widget_preview_preset_3">Huevos</string>
+    <string name="widget_preview_preset_4">Siesta</string>
+</resources>

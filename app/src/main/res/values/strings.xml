@@ -252,8 +252,13 @@
     <!-- Settings: language -->
     <string name="title_settings_language">Language</string>
     <string name="language_system_default">System default</string>
+    <string name="language_name_de" translatable="false">Deutsch</string>
     <string name="language_name_en" translatable="false">English</string>
+    <string name="language_name_es" translatable="false">Español</string>
+    <string name="language_name_fr" translatable="false">Français</string>
+    <string name="language_name_ja" translatable="false">日本語</string>
     <string name="language_name_pl" translatable="false">Polski</string>
+    <string name="language_name_zh" translatable="false">中文</string>
 
     <!-- Settings: reset -->
     <string name="title_settings_reset">Reset</string>

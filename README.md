@@ -51,7 +51,7 @@ Clock is an alarm clock, world clock, timer and stopwatch with home-screen widge
 ### Settings
 
 - **Backup and restore** of alarms, cities, timer presets and settings to a file you choose, also offered on the first start
-- **Language**: English or Polish, independent of the system language
+- **Language**: English, German, Spanish, French, Japanese, Polish or Simplified Chinese, independent of the system language
 - **Formats**: Time and date formats and the first day of the week follow the phone’s settings
 
 ## Requirements
