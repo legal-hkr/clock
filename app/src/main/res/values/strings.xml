@@ -325,6 +325,7 @@
     <string name="label_licenses">Open-source licenses</string>
     <string name="desc_licenses">Open-source components used by Clock</string>
     <string name="label_apache_license" translatable="false">Apache License 2.0</string>
+    <string name="label_bsd_license" translatable="false">BSD 3-Clause License</string>
     <string name="msg_about_privacy">Clock has no Internet access, doesn’t know where you are and can’t see your files.</string>
     <string name="whats_new_title">What’s new</string>
     <string name="whats_new_badge">New</string>
