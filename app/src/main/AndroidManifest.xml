@@ -31,6 +31,24 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Clock">
 
+        <!--
+          The live icon: launchers that read Launcher3's keys turn its hands to the time (ic_launcher_clock.xml has
+          the layers). Launcher3 itself does it only for the clock its build names; the family's launcher for any app.
+        -->
+        <meta-data
+            android:name="com.android.launcher3.LEVEL_PER_TICK_ICON_ROUND"
+            android:resource="@mipmap/ic_launcher_clock" />
+        <meta-data
+            android:name="com.android.launcher3.HOUR_LAYER_INDEX"
+            android:value="1" />
+        <meta-data
+            android:name="com.android.launcher3.MINUTE_LAYER_INDEX"
+            android:value="2" />
+        <!-- The family's launcher: the hands of the monochrome layers are cut out of the face, not drawn over it. -->
+        <meta-data
+            android:name="sh.hnet.launcher.CLOCK_HANDS_CUT_OUT"
+            android:value="true" />
+
         <activity
             android:name=".MainActivity"
             android:exported="true"

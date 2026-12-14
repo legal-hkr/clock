@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Live clock icon's monochrome layer for launchers that turn the hands (Launcher3's format, read from the manifest's
+  com.android.launcher3.* meta-data): layer 1 the hour hand, layer 2 the minute hand, both drawn at 12:00. A launcher
+  sets each rotate's level from the time: the hour hand 0 to 719 for the minutes of twelve hours (one turn, so
+  toDegrees = 360 × 10000 / 720), the minute hand the same minutes (twelve turns, toDegrees = 4320 × 10000 / 720).
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/ic_launcher_clock_monochrome_face" />
+    <item>
+        <rotate
+            android:drawable="@drawable/ic_launcher_clock_monochrome_hour"
+            android:fromDegrees="0"
+            android:toDegrees="5000"
+            android:pivotX="50%"
+            android:pivotY="50%" />
+    </item>
+    <item>
+        <rotate
+            android:drawable="@drawable/ic_launcher_clock_monochrome_minute"
+            android:fromDegrees="0"
+            android:toDegrees="60000"
+            android:pivotX="50%"
+            android:pivotY="50%" />
+    </item>
+</layer-list>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Live clock icon, the face: ic_launcher_foreground without its hands, which are the layers ic_launcher_clock_hour and _minute that the launcher turns (ic_launcher_clock_layers). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="768"
+    android:viewportHeight="768">
+    <group android:translateX="128" android:translateY="128">
+        <path
+            android:pathData="M69,256 a187,187 0 1,0 374,0 a187,187 0 1,0 -374,0 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="110" android:startY="110" android:endX="400" android:endY="410" android:startColor="#FF8FD0FF" android:endColor="#FF1B3BB0" />
+            </aapt:attr>
+        </path>
+        <path
+            android:pathData="M242,108 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 Z"
+            android:fillColor="#FFFFFFFF"
+            android:fillAlpha="0.75" />
+    </group>
+</vector>

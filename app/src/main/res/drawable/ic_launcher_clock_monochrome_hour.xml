@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Live clock icon, monochrome hour hand at twelve o'clock, cut out of the face. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="768"
+    android:viewportHeight="768">
+    <group android:translateX="128" android:translateY="128">
+        <!-- Turned about the face's middle from its place in the drawing to twelve o'clock -->
+        <group android:rotation="55.24" android:pivotX="256" android:pivotY="256">
+            <path
+                android:pathData="M268.1,231.9 L181.3,188.5 A13,13 0 0,0 166.6,209.6 L237.6,275.7 A27,27 0 1,0 268.1,231.9 Z"
+                android:fillColor="#FF000000" />
+        </group>
+    </group>
+</vector>
