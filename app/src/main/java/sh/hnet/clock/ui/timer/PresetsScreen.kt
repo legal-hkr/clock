@@ -237,7 +237,7 @@ private fun PresetSheet(preset: TimerPreset?, onDismiss: () -> Unit, onSave: (St
     // Leaving the name moves the focus to the duration: merely clearing it in a sheet's window hands it straight back to the field
     val duration = remember { FocusRequester() }
     val keyboardController = LocalSoftwareKeyboardController.current
-    val leaveName = {
+    val leaveName: () -> Unit = {
         if (nameFocused) duration.requestFocus()
         keyboardController?.hide()
     }
