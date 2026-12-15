@@ -1,0 +1,12 @@
+v0.3.6
+
+New:
+- New languages: German, Spanish, French, Japanese and Simplified Chinese
+- In Launcher from the same family, the icon’s hands show the current time
+
+Fixes:
+- A damaged settings or cities file no longer makes the app close at every start
+- Open-source licenses now list Protocol Buffers, part of DataStore, under its BSD license
+
+Changes:
+- Updated libraries and build tools

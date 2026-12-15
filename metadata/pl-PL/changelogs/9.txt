@@ -1,0 +1,12 @@
+v0.3.6
+
+Nowości:
+- Nowe języki: niemiecki, hiszpański, francuski, japoński i chiński uproszczony
+- W Ekranie głównym z tej samej rodziny wskazówki na ikonie pokazują aktualną godzinę
+
+Poprawki:
+- Uszkodzony plik ustawień lub miast nie zamyka już aplikacji przy każdym uruchomieniu
+- Licencje open source wymieniają też Protocol Buffers z DataStore, na licencji BSD
+
+Zmiany:
+- Nowe wersje bibliotek i narzędzi do budowania

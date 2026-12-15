@@ -16,8 +16,8 @@ android {
         applicationId = "sh.hnet.clock"
         minSdk = 34
         targetSdk = 37
-        versionCode = 8
-        versionName = "v0.3.5"
+        versionCode = 9
+        versionName = "v0.3.6"
     }
 
     buildTypes {
